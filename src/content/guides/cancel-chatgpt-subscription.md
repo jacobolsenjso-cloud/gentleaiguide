@@ -37,9 +37,11 @@ You can do this on a computer, or in a web browser on your phone or tablet. The 
 1. Go to **chatgpt.com** and sign in with the same email address you used to pay.
 2. Click your name or your small round profile picture. At the time of writing, it sits in a corner of the screen.
 3. Choose **Settings**.
-4. Look for the section about your **account** or your **plan**. You should see the name of the plan you pay for.
-5. Click **Manage** (or something similar) next to it, then choose **Cancel subscription**.
+4. Choose **Billing**.
+5. Under **Cancel plan**, choose **Cancel**.
 6. Follow the steps to confirm. You may be asked why you're leaving — you don't have to give a reason.
+
+Do this at least 24 hours before your next billing date. Later than that, the next payment may already be on its way.
 
 When you're done, check your email. You should receive a confirmation that the subscription has been cancelled. Keep that email until the next billing date has passed without a charge.
 
@@ -75,7 +77,7 @@ That's worth knowing for two reasons.
 
 **You don't lose your account.** Your free account stays, and so do your saved conversations. You can carry on using the free version of ChatGPT — which is good enough for most everyday jobs, as we explain in [do I need to pay?](/guides/do-i-need-to-pay/)
 
-**Don't expect money back automatically.** Cancelling doesn't normally refund the month you're in. If you were charged by mistake, or charged after you cancelled, contact whoever took the payment: OpenAI's help pages if you paid on the website, or Apple or Google if you paid through their app store. Be polite and specific: say when you cancelled and when the charge appeared. If that gets nowhere, your bank can advise you on disputing a payment.
+**Don't expect money back automatically.** Cancelling doesn't normally refund the month you're in. If you were charged by mistake, or charged after you cancelled, ask for a refund in the right place. If you paid on the website or through Google Play, contact OpenAI's support. If you paid through Apple, ask Apple. Be polite and specific: say when you cancelled and when the charge appeared. If that gets nowhere, your bank can advise you on disputing a payment.
 
 If you'd like to stop using ChatGPT altogether, cancel the subscription first, and only then think about deleting the account. Doing it in that order means you won't be left with a payment you can't find a way to stop. Our guide to [what AI remembers about you](/guides/can-ai-remember-me/) explains how to delete your conversations if you want a clean break.
 
