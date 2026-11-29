@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const dir = resolve(root, 'public/images/articles');
+const mapper = [resolve(root, 'public/images/articles'), resolve(root, 'public/images/spots')]; // spots = alle er frie figurer
 const MAERKE = 'GentleAIGuide-watermark';
 const XMP = `<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" Iptc4xmpExt:DigitalSourceType="http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia" photoshop:Credit="AI-generated image, gentleaiguide.com (${MAERKE})"/></rdf:RDF></x:xmpmeta>`;
 const font = 'font-family="Arial, Helvetica, Liberation Sans, sans-serif" font-weight="bold"';
@@ -33,8 +33,10 @@ export async function maerk(buf, spot) {
   const k = w / 1024;
   const r = (n) => Math.round(n * k);
   if (spot) {
-    const strimmel = r(70);
-    const svg = `<svg width="${w}" height="${h + strimmel}" xmlns="http://www.w3.org/2000/svg"><text x="${w / 2}" y="${h + r(48)}" text-anchor="middle" ${font} font-size="${r(30)}" fill="#1F2A44">AI-generated · GentleAIGuide.com</text></svg>`;
+    // Små figurer vises også små: teksten følger bredden, så den altid fylder ca. 85 % af figuren og kan læses
+    const fs = Math.max(r(30), Math.round(w * 0.052));
+    const strimmel = Math.round(fs * 2.3);
+    const svg = `<svg width="${w}" height="${h + strimmel}" xmlns="http://www.w3.org/2000/svg"><text x="${w / 2}" y="${h + Math.round(fs * 1.6)}" text-anchor="middle" ${font} font-size="${fs}" fill="#1F2A44">AI-generated · GentleAIGuide.com</text></svg>`;
     const stor = await sharp(buf).ensureAlpha().extend({ bottom: strimmel, background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
     return sharp(stor).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ palette: true, quality: 92, effort: 10 }).toBuffer();
   }
@@ -54,11 +56,11 @@ export async function maerk(buf, spot) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const kunTjek = process.argv.includes('--check');
   let nye = 0, mangler = 0;
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.png'))) {
+  for (const dir of mapper) for (const f of readdirSync(dir).filter((x) => x.endsWith('.png'))) {
     const buf = readFileSync(resolve(dir, f));
     if (await erMaerket(buf)) continue;
     if (kunTjek) { mangler++; console.log(`mangler vandmærke: ${f}`); continue; }
-    writeFileSync(resolve(dir, f), await maerk(buf, f.endsWith('-spot.png')));
+    writeFileSync(resolve(dir, f), await maerk(buf, f.endsWith('-spot.png') || dir.endsWith('spots')));
     nye++;
   }
   console.log(kunTjek ? `${mangler} billeder mangler vandmærke` : `${nye} billeder mærket`);
