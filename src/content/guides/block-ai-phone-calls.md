@@ -22,13 +22,19 @@ The good news is that blocking doesn't care how clever the script is. A call tha
 
 ## Turn on your phone's own call screening
 
-Both iPhone and Android have a built-in setting that silences calls from numbers you don't know, sending them straight to voicemail instead of ringing.
+Your phone can deal with many unwanted calls for you. An iPhone can screen or silence calls from numbers you haven't saved. Many Android phones can warn you about spam calls or filter them out.
 
-**On an iPhone:** open Settings, then Phone, then look for "Silence Unknown Callers." Turn it on. Calls from people in your contacts still ring as normal — it's only numbers you've never saved that get sent quietly to voicemail. If it's a genuine call — the doctor's surgery, a delivery driver — they'll leave a message, and you can call back.
+**On an iPhone:** open Settings, tap Apps, then tap Phone. Scroll down to "Screen Unknown Callers." You have three choices:
 
-**On an Android phone:** open your Phone app, tap the three dots (or your profile picture) in the corner, then Settings, then look for something called "Caller ID & spam" or "Spam and Call Screen." Turning this on lets your phone flag likely spam calls before you answer, and in some cases even screen the call for you and show you a transcript of what the caller says.
+- **Never** — calls from numbers you haven't saved ring as normal.
+- **Ask Reason for Calling** — your phone asks the caller why they're calling before it rings.
+- **Silence** — calls from numbers you haven't saved go quietly to voicemail.
 
-The wording of these menus shifts a little between phone models and updates, so if you can't find the exact name, search your phone's settings for the word "spam" or "unknown callers" — the feature is there on nearly every modern phone, at the time of writing.
+Calls from people in your contacts are not affected. Save the numbers you can't afford to miss, such as your doctor's surgery, before you turn this on. On an older iPhone, look under Settings, then Phone, for "Silence Unknown Callers" instead.
+
+**On an Android phone:** open your Phone app, go to its Settings, then look for something called "Caller ID & spam" or "Spam and Call Screen." Turning this on lets your phone flag or filter likely spam calls. On Google's Pixel phones, in some countries, it can also screen a call for you.
+
+The wording of these menus shifts a little between phone models and updates, so if you can't find the exact name, search your phone's settings for the word "spam" or "unknown callers". Not every phone has every option.
 
 ## Ask your network provider for free spam-call blocking
 
@@ -56,7 +62,7 @@ Nothing blocks every call, and you will occasionally still get one. When you do:
 
 ## The short version
 
-- Turn on "Silence Unknown Callers" (iPhone) or "Spam and Call Screen" (Android) in your phone's settings.
+- Use "Screen Unknown Callers" (iPhone) or "Caller ID & spam" (many Android phones) in your phone's settings.
 - Ask your network provider whether they offer free spam-call blocking, and switch it on.
 - If you still want more protection, add a well-reviewed call-blocking app from your phone's official app store.
 - Never press a button or call back a number the caller gave you — hang up and use a number you already trust.

@@ -24,7 +24,7 @@ That history matters, because it's part of why the choice felt so natural to the
 
 If the default doesn't sit right with you, or you simply prefer a different sound, you don't have to keep it. Here's roughly where to look:
 
-- **On an iPhone or iPad (Siri):** open Settings, tap Siri & Search, then Siri Voice. You can choose between several voices and accents.
+- **On an iPhone or iPad (Siri):** open Settings, tap Siri, then Siri Voice. On some versions the first step is called "Apple Intelligence & Siri" or "Siri & Search" instead. The voices you can choose from depend on your language and device.
 - **On an Amazon Echo (Alexa):** open the Alexa app, go to Settings, then Device Settings, choose your device, and look for Wake Word and Voice options. Amazon has also offered a well-known male voice as an alternative in some markets.
 - **On an Android phone (Google Assistant or Gemini):** open the Google app or Settings, find Assistant settings, then Assistant Voice, and pick from the options shown.
 
