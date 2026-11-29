@@ -2,11 +2,14 @@
 title: "Is it safe? What happens to the things you type"
 seoTitle: "Is AI safe? What happens to what you type"
 description: "Where your words go when you talk to an AI, what to keep to yourself, and simple habits that keep you in control."
-updated: 2026-08-31
+published: 2026-08-31
+updated: 2026-11-29
 order: 5
 category: "Staying safe"
 label: "Staying safe"
 image: "/images/articles/05-is-it-safe.png"
+imageAlt: "A laptop with a cloud above it and a padlock beside it"
+shortAnswer: "Everyday questions are fine. Keep passwords, ID and bank numbers out, and don't act on urgent requests for money."
 figure: "spot"
 ---
 
@@ -44,8 +47,7 @@ holiday planning — is comfortably within normal use.
 
 ## "Can it empty my bank account?"
 
-No. A chatbot on a website can only read what you type into it and write text
-back. It cannot reach into your computer, your files or your bank. The real
+Not by itself. An ordinary chatbot reads what you give it and writes text back. It cannot reach your computer, your files or your bank unless you connect them or give it permission. Some newer AI "agents" can click and fill in forms for you, so never let one near your bank. The real
 money-related danger is older than AI: **scammers**. Which brings us to the
 part of this guide that matters most.
 

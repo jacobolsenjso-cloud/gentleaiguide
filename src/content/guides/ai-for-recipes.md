@@ -5,8 +5,10 @@ summary: "Tell the AI what's in your cupboard and who you're cooking for, and it
 description: "AI is genuinely good at turning what you already have into dinner. It is less good at times, temperatures and food safety. Here's how to use it properly."
 category: "Everyday use"
 order: 22
-updated: 2026-09-09
+published: 2026-09-09
+updated: 2026-11-29
 image: "/images/articles/22-ai-for-recipes.png"
+imageAlt: "A chopping board with vegetables above a worktop with a tablet"
 label: "Everyday use"
 figure: "scene"
 targetQuestion: "how to use ai for recipes"
@@ -40,7 +42,7 @@ The single biggest improvement you can make is to stop asking for "a chicken rec
 
 Notice what all three have in common: ingredients, number of people, time, and any limits. Give it those four things and the answer will be usable. Leave them out and you'll get something generic.
 
-Then keep talking. "Can I swap the cream for milk?" "What do I serve with it?" "I only have a small oven dish — will this fit?" This back-and-forth is where the real value is. It costs nothing to ask a follow-up, and there's no such thing as a silly question. Nobody is listening but you.
+Then keep talking. "Can I swap the cream for milk?" "What do I serve with it?" "I only have a small oven dish — will this fit?" This back-and-forth is where the real value is. It costs nothing to ask a follow-up, and there's no such thing as a silly question. It won't get impatient.
 
 ## Where AI recipes go wrong
 

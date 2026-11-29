@@ -2,11 +2,13 @@
 title: "What is AI, actually? A plain-English answer"
 seoTitle: "What is AI? A plain-English answer"
 description: "Forget the movies and the headlines. Here's what today's AI really is, how it works in everyday terms, and why it sometimes feels like magic."
-updated: 2026-08-31
+published: 2026-08-31
+updated: 2026-11-29
 order: 1
 category: "Basics"
 label: "Start here"
 image: "/images/articles/01-what-is-ai.png"
+imageAlt: "A laptop with a speech bubble showing a light bulb"
 featured: true
 figure: "spot"
 ---
@@ -22,7 +24,7 @@ enormous amount of text** — books, articles, websites — and learned the
 patterns in how people write and explain things. When you ask it something, it
 uses those patterns to write an answer, one word at a time.
 
-That's it. No feelings, no intentions, no little person inside the machine.
+That's the heart of it. No little person inside the machine — and [no sign that it is aware of itself](/guides/ai-self-aware/).
 
 ## A helpful way to picture it
 
@@ -70,8 +72,7 @@ and patiently answering the questions you might feel silly asking a person.
 Patience is its superpower: it will explain something ten times, ten different
 ways, and never sigh.
 
-**Not good at:** knowing what happened five minutes ago, doing precise
-arithmetic, being right 100% of the time, and knowing *you* — your health, your
+**Not good at:** knowing what happened five minutes ago, doing precise arithmetic on its own, being right 100% of the time, and knowing *you* — your health, your
 finances, your family — beyond what you tell it.
 
 ## The one idea to take with you
@@ -80,6 +81,13 @@ Treat AI like a **knowledgeable, tireless, occasionally mistaken helper** — no
 an oracle. Use it to think *with* you, not *for* you. If you hold onto that one
 idea, you're already using AI more wisely than many people who use it daily.
 
+**Not sure where to begin?** [Learning AI at your own pace](/guides/learning-ai-for-seniors/) keeps it simple.
+
 **Ready for the next step?** [Have your first conversation with an
 AI](/guides/your-first-conversation/) — we'll walk through it together, click
 by click.
+
+## Official sources
+
+- [University of Helsinki and MinnaLearn: Elements of AI, a free course](https://www.elementsofai.com/)
+- [Google: machine learning glossary](https://developers.google.com/machine-learning/glossary)

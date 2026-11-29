@@ -5,9 +5,12 @@ summary: "AI is patient and available at 2 a.m. — but it's not a doctor. Where
 description: "AI is patient, available at 2 a.m., and never makes you feel silly. It's also not a doctor. Here's the honest line between the two — and how to use one to get more out of the other."
 category: "Questions"
 order: 17
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Questions"
 image: "/images/articles/17-ai-and-my-doctor.png"
+imageAlt: "A stethoscope beside a notebook and a pen"
+shortAnswer: "No, AI won't replace your doctor. Use it to understand words and prepare questions, and let a doctor examine you and decide."
 figure: "scene"
 ---
 
@@ -17,7 +20,7 @@ No. But it can do something almost as valuable: make your eight minutes with the
 
 ## What AI is genuinely good at
 
-**Explaining.** "What is a hiatus hernia, in plain English?" "What does 'elevated cholesterol' actually mean?" "My letter says 'benign' — is that good?" AI is excellent at this. It has read every patient leaflet ever written and can rephrase them for you without jargon and without hurry. This alone is worth a lot: most people leave appointments having understood half of what was said.
+**Explaining.** "What is a hiatus hernia, in plain English?" "What does 'elevated cholesterol' actually mean?" "My letter says 'benign' — is that good?" AI is excellent at this. It can rephrase medical language for you without jargon and without hurry. This alone is worth a lot: it's easy to leave an appointment without having taken everything in.
 
 **Preparing you.** "I have an appointment about knee pain. What questions should I ask?" You'll get a sensible list — how long it's been going on, what makes it worse, what treatments exist, what happens if we do nothing. Walk in with that list and you'll get a better appointment.
 
@@ -33,9 +36,9 @@ No. But it can do something almost as valuable: make your eight minutes with the
 
 **It doesn't know your history.** Your doctor knows you had that operation in 2019, that your mother had the same thing, that you're on three other medications. AI knows only what you type this minute — and [you shouldn't type all of that](/guides/never-type-this/).
 
-**It can be confidently wrong.** This is the one that matters most. AI generates an answer that *sounds* right based on patterns. For common questions the pattern is strong and the answer is reliable. For *your specific* combination of symptoms, age, medications and history, the pattern is thin — and it will sound exactly as confident either way. ([Why this happens.](/guides/when-ai-is-wrong/)) A doctor who's unsure says "let's run a test." AI doesn't know it's unsure.
+**It can be confidently wrong.** This is the one that matters most. AI generates an answer that *sounds* right based on patterns. For common questions the pattern is strong and the answer is usually sound. For *your specific* combination of symptoms, age, medications and history, the pattern is thin — and it will sound exactly as confident either way. ([Why this happens.](/guides/when-ai-is-wrong/)) A doctor who's unsure says "let's run a test." AI doesn't know it's unsure.
 
-**It can't take responsibility.** If a doctor gets it wrong, there's a system — a second opinion, a complaint, a record. If AI gets it wrong, there's nothing. That's not a small difference when it's your health.
+**It can't take responsibility.** If a doctor gets it wrong, there's a system — a second opinion, a complaint, a record. If a chatbot gets it wrong, you can't count on anything like that. That's not a small difference when it's your health.
 
 ## The two questions never to outsource
 
@@ -47,11 +50,11 @@ No. But it can do something almost as valuable: make your eight minutes with the
 
 **Before the appointment:** understand your symptoms, prepare your questions, learn the words.
 
-**In the appointment:** the doctor examines, decides, prescribes. You ask your prepared questions. You take notes (or ask if you can record — many doctors say yes).
+**In the appointment:** the doctor examines, decides, prescribes. You ask your prepared questions. You take notes (or ask if you may record).
 
 **After the appointment:** paste your notes or the letter into AI and ask "what did this mean, and what am I supposed to do now?" Then, if something doesn't make sense, ring the surgery.
 
-People who do this report the same thing: the doctor takes them more seriously, because they arrive prepared and ask good questions. That's the real "AI in healthcare" — not a replacement, but a better patient.
+Arriving prepared, with good questions, helps you get more out of a short appointment. That's the real "AI in healthcare" — not a replacement, but a better patient.
 
 ## A word about the tone
 

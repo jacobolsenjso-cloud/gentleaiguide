@@ -15,6 +15,12 @@ const guides = defineCollection({
     order: z.number(),
     // Sæt til dato når Jacob har godkendt teksten
     updated: z.coerce.date(),
+    // Første udgivelse (29/11-2026). Styrer rækkefølge, arkiv og RSS; mangler den, bruges updated.
+    published: z.coerce.date().optional(),
+    // Kort billedbeskrivelse (alt-tekst) til skærmlæsere og Google
+    imageAlt: z.string().optional(),
+    // Svaret i 1-2 sætninger, vist øverst. Udelades, når artiklens første sætning allerede er svaret.
+    shortAnswer: z.string().optional(),
     // Kort label der vises på kortet, fx "Start here"
     label: z.string().optional(),
     // Kategori i kategorilinjen (Basics, Staying safe, Everyday use, Tools, Questions)

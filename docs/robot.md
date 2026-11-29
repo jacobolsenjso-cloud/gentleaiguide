@@ -102,8 +102,11 @@ summary: "Under 155 tegn. Én hel sætning der besvarer spørgsmålet. Ingen '�
 description: "1-2 sætninger, den ærlige lede-tekst under overskriften."
 category: "Staying safe"        # præcis som i src\site.ts
 order: NN                       # højeste eksisterende order + 1
-updated: ÅÅÅÅ-MM-DD             # dagens dato
+published: ÅÅÅÅ-MM-DD           # dagens dato - ændres ALDRIG bagefter
+updated: ÅÅÅÅ-MM-DD             # samme dato; kun en senere rettelse af teksten ændrer den
 image: "/images/articles/NN-<slug>.png"
+imageAlt: "Hvad billedet viser, på engelsk, under 125 tegn"   # skrives EFTER du har set billedet
+# shortAnswer bruges ikke her: første afsnit ER svaret
 label: "Staying safe"           # samme som category
 figure: "scene"                 # robot-artikler er altid 'scene' (ingen frilægning nødvendig)
 # INGEN draft-linje: artiklen skal vises fuldt ud på preview-sitet (forside,
@@ -133,11 +136,59 @@ ai, phone, calls — alle med, i rækkefølge). Ikke "Silence the Machines".
 - Sikkerhed og sundhed: aldrig råd der kan skade. Ved læge-, penge- eller
   juridiske emner: sig tydeligt, hvornår man skal tale med et menneske.
 - Slut med et kort "The short version"-afsnit: 3-5 punkter man kan huske.
+- Sidst af alt, efter "The short version": `## Official sources` (se 4b).
 - **Link til mindst én "Start here"-guide** med almindelig markdown, fx
   `[what AI actually is](/guides/what-is-ai/)`. De fem: `what-is-ai`,
   `your-first-conversation`, `is-it-safe`, `when-ai-is-wrong`,
   `everyday-uses`. Link gerne også til én anden relevant artikel.
 - Ingen billeder i teksten, ingen HTML, ingen tabeller.
+
+## 4b. Kilder og fakta (OBLIGATORISK, 29/11-2026)
+
+Gennemgangen 29/11 fandt 34 artikler uden én kilde, tre forældede menuer og ca. 60
+sætninger, der var for sikre ("most researchers agree", "will never", "always").
+Derfor gælder for hver ny artikel:
+
+1. **Find kilderne FØR du skriver.** 2-4 officielle eller førstehåndskilder: firmaets
+   egen hjælpeside (Apple, Google, Microsoft, OpenAI, Amazon), myndigheder (FTC, NCSC,
+   NHS, GOV.UK, EU, WHO), universiteter, domstole. Ikke blogs, ikke salgssider.
+2. **Åbn og læs hver kilde.** Et link, du ikke har læst, må ikke stå der. Kan siden ikke
+   åbnes, så vælg en anden.
+3. **Hver påstand, læseren kan handle på, skal kunne findes i en kilde:** menuer, priser,
+   regler, sikkerhed, helbred, penge, jura. Kan den ikke, så skriv den om eller slet den.
+4. **Menuer og knapper tjekkes mod firmaets hjælpeside SAMME DAG.** Aldrig efter
+   hukommelsen. Skriv kun de trin, siden viser. Skriv ikke en menu, du ikke kan finde.
+5. **Ingen for sikre påstande:** ikke "most researchers", "studies show", "experts say",
+   "always", "never", "guaranteed". Navngiv kilden ("In 2023, the ... concluded"), eller
+   skriv "often", "can", "may", hvis det er sandt.
+6. **Regler og ret er forskellige fra land til land.** Sig det, og sig hvilket land
+   kilden gælder.
+7. Afslut artiklen sådan (mindst 2 links, rigtigt navn på siden):
+
+```markdown
+## Official sources
+
+- [FTC (US): how to block unwanted calls](https://consumer.ftc.gov/articles/how-block-unwanted-calls)
+- [Apple: manage unknown callers on iPhone](https://support.apple.com/en-us/111106)
+```
+
+Kan du ikke finde 2 gode kilder, så vælg et andet spørgsmål. En kørsel uden artikel er fin.
+
+## 4c. Ét link ind
+
+Tilføj ÉT naturligt link til den nye artikel i den ældre artikel, der passer bedst (kun en
+halv eller hel sætning; ret intet andet i den, og lad dens datoer være). Ellers får nye
+artikler ingen links, og Google har svært ved at finde dem.
+
+## 4d. Kontrol
+
+```bash
+node scripts/check-article.mjs <slug>     # skal ende med "OK"
+```
+
+Scriptet kan ikke se, om en påstand er sand. Læs derfor artiklen igennem én gang til, sætning
+for sætning, med kilderne åbne, før du går videre. Står der "SE SELV EFTER", så åbn siden.
+Mangler billedet endnu, så kør kontrollen igen, når det er kommet.
 
 ## 5. Illustration
 
@@ -149,9 +200,13 @@ Tilføj artiklen i `scripts/illustrations.json` under `"articles"` med nøglen
 ```
 
 Motiv-regler (stilen er låst, kun motivet skifter): én tydelig genstand eller
-mini-scene, roligt, ingen tekst/logoer/bogstaver, helst ting frem for personer
+mini-scene, roligt, ingen tekst/logoer/bogstaver. **KUN TING: ingen personer og ingen
+hænder** (29/11: 7 billeder måtte laves om på grund af hænder, et Apple-logo og ting, der
+voksede sammen). Højst tre ting i motivet. Stilen "objects" er nu standard
 (en telefon med et rødt kryds, et brev med en lup, en kop te ved en tablet).
-Skriv POSITIVT hvad der skal være — "no people" ignoreres af billed-AI'en.
+Skriv POSITIVT hvad der skal være, og slut med "objects only, plain screens" — "no people"
+alene ignoreres af billed-AI'en. Vandmærket ("AI-generated" og GentleAIGuide.com) lægges
+automatisk på af `scripts/illustrate.mjs`; skriv det aldrig i motivet.
 
 **Selve billedet tegnes af GitHub, ikke af dig.** Når grenen pushes (trin 6),
 kører GitHub Actions-jobbet "Illustrate" (`.github/workflows/illustrate.yml`):
@@ -192,9 +247,16 @@ kommet fra GitHub-jobbet, åbn PNG-filen med Read-værktøjet og SE på den.
 Billed-AI'en sætter ofte vrøvle-tekst ind ("SELAI VIDEO" stod på en skærm i
 den første kørsel 9/9, og Jacob så det før robotten gjorde). Er der bogstaver,
 tal, ord, et logo eller noget der ligner skrift — hvor som helst i billedet —
-slet filen, commit, push, og lad jobbet tegne igen. Højst 3 forsøg. Er der
-stadig skrift, så skriv i pull request-teksten at billedet har tekst, der skal
-males over. Skriv altid, at billedet er tjekket, og hvad det forestiller.
+slet filen, commit, push, og lad jobbet tegne igen. (Vandmærket "AI-generated" og
+"GentleAIGuide.com" SKAL være der og tæller ikke som fejl.)
+
+Tjek også hver af disse, og tegn om ved ét nej:
+- Ingen hænder, fingre, ansigter eller dele af personer.
+- Ingen mærkelogoer (fx et æble på en computer).
+- Ting hænger rigtigt sammen: intet svæver, intet er vokset sammen, intet er dobbelt.
+- Motivet passer til artiklen, og intet vigtigt er skåret af i 16:10-udsnittet.
+
+Højst 3 forsøg. Er der stadig fejl, så skriv præcis hvad i pull request-teksten. Skriv altid, at billedet er tjekket, og hvad det forestiller.
 
 ## 6. Byg, gren, pull request
 
@@ -204,7 +266,7 @@ grep -c "<loc>" dist/sitemap-0.xml          # ét mere end før
 ls dist/guides/<slug>/index.html            # findes
 
 git checkout -b draft/<slug>
-git add src/content/guides/<slug>.md scripts/illustrations.json docs/used-questions.json
+git add src/content/guides/<slug>.md src/content/guides/<artiklen med linket>.md scripts/illustrations.json docs/used-questions.json
 git add public/images/articles/NN-<slug>.png   # kun hvis billedet blev lavet
 git commit -F /tmp/msg.txt   # engelsk: hvilket spørgsmål, hvilken kategori, hvorfor
 git push -u origin draft/<slug>
@@ -216,7 +278,10 @@ Titel: `New article: <titel>`. Tekst (engelsk er fint på GitHub, men skriv
 den til Jacob på dansk):
 
 > **Ny artikel til godkendelse**
-> Kategori: <kategori> · Søgning: "<spørgsmål>" · <ord> ord · Illustration: ja/nej (tjekket for tekst)
+> Kategori: <kategori> · Søgning: "<spørgsmål>" · <ord> ord · Illustration: ja/nej (tjekket: tekst, hænder, logoer, sammenhæng)
+> Kilder læst i dag: <navn + link for hver>
+> Det, jeg er mindst sikker på: <1-2 sætninger, eller "intet">
+> Kontrol: `check-article` OK · link ind fra: <artikel>
 >
 > Læs den her (Cloudflare bygger preview på 1-3 min):
 > https://<alias>.gentleaiguide.pages.dev/guides/<slug>/
@@ -254,7 +319,7 @@ opdateres selv), svar kort i en kommentar, og skriv ingen ny artikel den dag.
 
 ## 9. Det du ikke gør
 
-- Ikke ændre design, layout, andre artikler eller `src\site.ts`.
+- Ikke ændre design, layout, andre artikler (undtagen det ene link i 4c) eller `src\site.ts`.
 - Ikke slå AdSense, analytics eller andre scripts til.
 - Ikke pushe til `main`. Ikke merge selv. Ikke skrive mere end én artikel.
 - Ikke skrive om noget, du ikke kan svare ærligt på.

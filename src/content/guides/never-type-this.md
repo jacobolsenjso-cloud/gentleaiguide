@@ -4,9 +4,12 @@ seoTitle: "What never to type into an AI"
 description: "Most things are fine to share with a chatbot. A few are not. Here is the short list, why each one matters, and what to type instead."
 category: "Staying safe"
 order: 8
+published: 2026-09-04
 updated: 2026-09-04
 label: "Staying safe"
 image: "/images/articles/08-never-type-this.png"
+imageAlt: "A checklist on a fridge with a card, an ID and a key"
+shortAnswer: "Never type passwords, ID or account numbers, or other people's private details."
 figure: "scene"
 ---
 

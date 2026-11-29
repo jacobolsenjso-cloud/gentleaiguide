@@ -5,8 +5,10 @@ summary: "Give AI the job advert and your real experience, ask for a draft, then
 description: "A cover letter is hard to start and easy to polish. Here is how to use AI to get a good first draft, what to give it, and what to check before anyone reads it."
 category: "Everyday use"
 order: 32
+published: 2026-11-09
 updated: 2026-11-09
 image: "/images/articles/32-ai-cover-letter.png"
+imageAlt: "A blank sheet of paper on a desk with a pen and a cup of coffee"
 label: "Everyday use"
 figure: "scene"
 targetQuestion: "how to use ai to write a cover letter"
@@ -79,3 +81,7 @@ Chatbots are not private in the way a letter in a sealed envelope is. Leave out 
 - Check every fact, name and date before sending.
 - Rewrite until it sounds like you, and add one sentence only you could write.
 - Keep personal details out of the chat, and add them to the finished letter yourself.
+
+## Official sources
+
+- [National Careers Service (England): how to write a cover letter](https://nationalcareers.service.gov.uk/careers-advice/covering-letter)

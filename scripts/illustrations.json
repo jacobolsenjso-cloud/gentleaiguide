@@ -1,5 +1,5 @@
 {
-  "defaultStyle": "flat2",
+  "defaultStyle": "objects",
   "styles": {
     "flat": "Flat vector-style editorial illustration, warm and friendly, simple shapes with soft rounded edges and thick charcoal outlines. Limited palette: cream background (#FBF7EF), deep teal (#0F766E), burnt amber (#B45309), charcoal (#2B2B2B), light sand. Characters are adults aged 55-70, drawn with dignity and warmth, modern everyday clothing, varied appearances. No text, no letters, no logos, no readable words on any screen or paper. One clear subject, plenty of calm empty background, gentle daylight. Wide landscape composition.",
     "painterly": "Warm, softly painted editorial illustration with real depth: gentle natural daylight, soft shadows, subtle brush texture, realistic human proportions and calm expressions. Colour mood: cream and warm sand tones, deep teal accents, a touch of burnt amber; never garish. Characters are adults aged 55-70, drawn with dignity and warmth, modern everyday clothing, varied appearances. Absolutely no text, letters, numbers, lettering or writing anywhere in the image — not on screens, paper, cables, walls or clothing. No logos. One clear subject, uncluttered background, quiet domestic setting.",
@@ -15,7 +15,7 @@
     },
     "2": {
       "slug": "your-first-conversation",
-      "motif": "An older woman on a sofa typing her first message on a tablet, a single speech bubble rising from it, cup of tea on a side table"
+      "motif": "A teal armchair beside a small round table with a plain tablet showing a single empty speech bubble and a cup of tea, objects only, no people, no hands, no text"
     },
     "3": {
       "slug": "ai-words-explained",
@@ -47,7 +47,7 @@
     },
     "10": {
       "slug": "difficult-email",
-      "motif": "An older man at a desk with a handwritten letter and a laptop, a crumpled draft in the bin, a satisfied small smile"
+      "motif": "An open plain laptop with a blank envelope floating above it and a cup of tea beside it, objects only, no people, no hands, no text"
     },
     "11": {
       "slug": "planning-a-trip",
@@ -59,7 +59,7 @@
     },
     "13": {
       "slug": "chatgpt-explained",
-      "motif": "An older woman leaning in curiously toward a laptop whose screen shows a single large friendly speech bubble, warm daylight"
+      "motif": "A single plain laptop with one large empty speech bubble rising from its blank screen, objects only, no people, no hands, no text"
     },
     "14": {
       "slug": "gemini-explained",
@@ -75,7 +75,7 @@
     },
     "17": {
       "slug": "ai-and-my-doctor",
-      "motif": "A stethoscope and a laptop on the same table with a clear gap between them, a small heart icon on the stethoscope side, no people"
+      "motif": "A coiled stethoscope lying beside one plain closed notebook and a pen on a table, objects only, no people, no hands, no text, no laptop"
     },
     "18": {
       "slug": "grandchilds-homework",
@@ -83,7 +83,7 @@
     },
     "19": {
       "slug": "do-i-need-to-pay",
-      "motif": "Two doors side by side: one open and welcoming, one with a small coin slot in the front, an older woman calmly choosing the open one"
+      "motif": "A closed piggy bank and a plain smartphone side by side on a table, three round plain coins in front, objects only, no people, no numbers, no text"
     },
     "20": {
       "slug": "can-ai-remember-me",
@@ -115,7 +115,7 @@
     },
     "27": {
       "slug": "ai-write-a-story",
-      "motif": "An open children's picture book lying on a wooden table, a small knitted toy train resting beside it, a cup of tea and a pair of reading glasses, warm lamp light, objects only, blank pages with soft colourful shapes, no words"
+      "motif": "An open storybook with blank pages, a small red toy train standing beside it and a cup of tea, objects only, no lamp, no people, no text"
     },
     "28": {
       "slug": "ai-self-aware",
@@ -131,7 +131,7 @@
     },
     "31": {
       "slug": "avoid-voice-scams",
-      "motif": "A cream-coloured vintage telephone handset resting on a small wooden table next to a large teal shield with a green tick, a cup of tea beside it, warm daylight, calm mood, objects only, smooth plain surfaces"
+      "motif": "One vintage cream telephone with its receiver resting on it and a plain teal shield behind it, objects only, no second telephone, no people, no numbers, no text"
     },
     "32": {
       "slug": "ai-cover-letter",

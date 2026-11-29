@@ -5,9 +5,12 @@ summary: "AI can sketch a whole holiday in minutes. It's genuinely useful — as
 description: "AI can sketch a whole holiday in minutes: where to go, what to see, how to get around. It's genuinely useful — as long as you know which parts to double-check before paying for anything."
 category: "Everyday use"
 order: 11
+published: 2026-09-04
 updated: 2026-09-04
 label: "Everyday use"
 image: "/images/articles/11-planning-a-trip.png"
+imageAlt: "A map with a tablet, a magnifying glass and a passport"
+shortAnswer: "Let AI sketch the trip, then check every time, price and rule on the official website before you book."
 figure: "spot"
 ---
 
@@ -69,3 +72,8 @@ That's the relationship: it plans, you verify, it adjusts. Nobody's paid for a c
 ## The one thing to remember
 
 AI is a superb planning *partner* and an unreliable *source*. Let it do the thinking; do the checking yourself, at the real website, before any money changes hands.
+
+## Official sources
+
+- [GOV.UK: foreign travel advice](https://www.gov.uk/foreign-travel-advice)
+- [European Union: air passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm)

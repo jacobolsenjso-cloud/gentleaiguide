@@ -5,13 +5,15 @@ summary: "Every AI has a free version and a paid one. What you actually get for 
 description: "Every AI has a free version and a paid one, and the paid one is always being advertised. Here's what you actually get for nothing, when paying makes sense, and how to avoid paying by accident."
 category: "Questions"
 order: 19
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Questions"
 image: "/images/articles/19-do-i-need-to-pay.png"
+imageAlt: "A piggy bank, a smartphone and some coins"
 figure: "spot"
 ---
 
-Short answer: **no.** For everything this site describes — letters, explanations, planning, understanding documents — the free versions are enough. Genuinely enough, not "enough for now."
+Short answer: **no.** For everything this site describes — letters, explanations, planning, understanding documents — the free versions are enough. For most people, that is all they need.
 
 The longer answer is worth reading, because the paid versions are advertised constantly, the prices change, and it's easy to end up subscribed to something you didn't mean to.
 
@@ -19,13 +21,13 @@ The longer answer is worth reading, because the paid versions are advertised con
 
 [ChatGPT](/guides/chatgpt-explained/), [Gemini](/guides/gemini-explained/), [Copilot](/guides/copilot-in-windows/) and most others have a free tier. With it you can:
 
-- Ask unlimited questions (with some limits during very busy periods)
+- Ask everyday questions, up to a limit that changes
 - Get letters, emails and explanations drafted
 - Paste in documents and photos and ask about them
 - Have long back-and-forth conversations
 - Save your chat history
 
-That's the whole toolkit for ordinary life. The free engines are the ones that were the paid ones a year or two ago. They are very good.
+That's the whole toolkit for ordinary life. The free versions are often as good as the paid ones were not long ago.
 
 ## What you get for paying
 
@@ -33,7 +35,7 @@ Typically around the price of a streaming subscription per month — check the c
 
 - **A more capable engine.** Better at hard reasoning, long documents, tricky writing. Noticeably better if you're doing demanding work; barely noticeable for a birthday card.
 - **Fewer limits.** No "you've used your allowance, come back in three hours."
-- **Extra features.** Longer memory, voice conversation, image creation, "projects," early access to new things.
+- **Extra features.** Higher limits for things like images and files, and early access to new things.
 
 ## When paying makes sense
 
@@ -41,7 +43,7 @@ Be honest with yourself about which of these describes you:
 
 - **You hit the free limits regularly** and it's annoying. That's the clearest sign.
 - **You use it for work** — writing reports, analysing documents, coding — and an hour saved a week pays for it.
-- **You want a specific feature** that's paid-only, like voice conversations or higher-quality image generation.
+- **You want a specific feature** that's paid-only, such as working with many files or making a lot of images.
 
 If none of those is you, keep the money. There's no prize for subscribing, and you can always upgrade later if the free one starts frustrating you. Nothing is lost by waiting.
 
@@ -64,15 +66,15 @@ This is the practical part.
 - **Copilot:** account.microsoft.com → *Services & subscriptions*.
 - **Anything via your phone:** phone *Settings* → search "subscriptions."
 
-If it says "Free," you're free. If it says something else and you don't remember choosing it, cancel it — there's always a *Cancel* or *Manage* button on that same page. You'll keep the paid features until the period you've paid for runs out.
+If it says "Free," you're free. If it says something else and you don't remember choosing it, cancel it. For ChatGPT, we have [a step-by-step guide](/guides/cancel-chatgpt-subscription/). You'll keep the paid features until the period you've paid for runs out.
 
 ## A word on "free" and privacy
 
-Free isn't quite free: the companies use your conversations to improve their systems, unless you turn that off. Paid plans sometimes exclude your data from training by default; free ones usually don't. It's not a reason to pay — you can turn it off on the free version too. [Here's how.](/guides/can-ai-remember-me/)
+Free isn't quite free: companies may use your conversations to improve their systems unless you turn that off. Personal paid plans may do the same. It's not a reason to pay — the main chatbots let you switch it off in the settings. [Here's how.](/guides/can-ai-remember-me/)
 
 ## The short version
 
-Use the free version. Give it a month. If you keep hitting limits or wishing it were cleverer, that's the moment to consider paying — and not before. And check your subscriptions once a year, because "I don't remember subscribing to that" is the most common way anyone ends up paying for AI.
+Use the free version. Give it a month. If you keep hitting limits or wishing it were cleverer, that's the moment to consider paying — and not before. And check your subscriptions once a year, because it's easy to forget something you signed up for.
 
 ## Official sources
 

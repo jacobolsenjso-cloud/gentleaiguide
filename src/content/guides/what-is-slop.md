@@ -5,8 +5,10 @@ summary: "AI slop is cheap, careless, computer-made content posted in bulk to gr
 description: "You have probably scrolled past AI slop without knowing its name. Here is what it is, why it exists and how to recognise it calmly."
 category: "Basics"
 order: 30
-updated: 2026-10-29
+published: 2026-10-29
+updated: 2026-11-29
 image: "/images/articles/30-what-is-slop.png"
+imageAlt: "A basket of identical pale balls with one apple in front"
 label: "Basics"
 figure: "scene"
 targetQuestion: "what is ai slop"
@@ -20,13 +22,13 @@ If you have ever seen a very odd picture of a log cabin carved from a single gia
 
 "Slop" is an old word for sloppy, low-grade stuff, like the scraps once thrown to farm animals. People started using it for AI-made rubbish because it fits: it is produced quickly, in bulk, with no real thought behind it.
 
-It is not an official or technical term. Nobody measures slop with a ruler. It is simply a popular way of saying "this was churned out by a machine, and nobody cared whether it was any good".
+It is an everyday word, not a technical one. The dictionary publisher Merriam-Webster chose it as its Word of the Year for 2025. It is simply a popular way of saying "this was churned out by a machine, and nobody cared whether it was any good".
 
 Not everything made with AI is slop. A person who uses AI to help draft a letter, then reads it and corrects it, is not making slop. The difference is care. Slop is what you get when nobody checks, nobody minds and the only aim is to be seen. If you would like the basics first, [what AI actually is](/guides/what-is-ai/) is a good starting point.
 
 ## Why anyone makes it
 
-The reason is almost always attention, and attention can turn into money. Many websites and social media pages earn something when people look at, like or share their posts. AI tools can make a picture or an article in seconds, so someone can post dozens a day at almost no cost.
+The reason is often attention, and attention can turn into money. Many websites and social media pages earn something when people look at, like or share their posts. AI tools can make a picture or an article in seconds, so someone can post dozens a day at almost no cost.
 
 Some of it is made for clicks. Some of it is made to push people towards a website full of adverts. Some is made to build up a page with lots of followers, which can later be used to sell things or spread other messages. A little of it is made as a joke. The common thread is quantity over quality.
 

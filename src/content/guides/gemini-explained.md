@@ -5,9 +5,12 @@ summary: "You may already be using Gemini without knowing it — it's in Google 
 description: "You may already be using Gemini without knowing it — it's in Google search, in Gmail, and on most Android phones. What it is, where it hides, and how to use it on purpose."
 category: "Tools"
 order: 14
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Tools"
 image: "/images/articles/14-gemini-explained.png"
+imageAlt: "A smartphone showing a four-point star"
+shortAnswer: "Gemini is Google's AI. You can use it free at gemini.google.com, and you can choose how much you use it."
 figure: "spot"
 ---
 
@@ -17,7 +20,7 @@ This guide is about recognising it, deciding whether you want it, and using it d
 
 ## Where you'll meet it
 
-**At the top of Google search.** Search for almost any question and, above the usual list of links, you may see an "AI Overview" — a paragraph written by Gemini summarising an answer. It's often helpful. It's also occasionally wrong in the same confident way [all AI can be](/guides/when-ai-is-wrong/), so treat it as a starting point, and scroll down to the actual websites for anything that matters.
+**At the top of Google search.** Search for almost any question and, above the usual list of links, you may see an "AI Overview" — a paragraph written by Google's AI summarising an answer. ([How Google's AI works.](/guides/google-ai-works/)) It's often helpful. It's also occasionally wrong in the same confident way [all AI can be](/guides/when-ai-is-wrong/), so treat it as a starting point, and scroll down to the actual websites for anything that matters.
 
 **In Gmail.** Buttons offering to "help me write," summarise a long email, or suggest replies. Optional; ignore them if you like.
 
@@ -56,7 +59,7 @@ This is handy and also worth a moment's thought. It means the AI can read your e
 
 ## If you'd rather it went away
 
-You can. On many Android phones Gemini has now replaced the old Assistant completely, and there is no way back. Where the option still exists, search your phone's settings for "digital assistant". In search, you can't fully remove AI Overviews, but you can ignore them, and adding the word "-ai" to the end of a search hides them on some versions. In Gmail, the suggestion buttons can be switched off under Settings → "Smart features."
+You can. On many Android phones Gemini has replaced the old Assistant, and you may not be able to go back. Where the option still exists, search your phone's settings for "digital assistant". In search, you can't fully remove AI Overviews, but you can ignore them, and adding the word "-ai" to the end of a search hides them on some versions. In Gmail, the suggestion buttons can be switched off under Settings → "Smart features."
 
 None of this is required. The point is only that it's *your* choice — and now you know where the switches are.
 

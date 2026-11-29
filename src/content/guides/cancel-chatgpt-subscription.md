@@ -5,8 +5,10 @@ summary: "Cancel ChatGPT where you first paid for it: in ChatGPT's own settings,
 description: "You signed up for the paid version and now you'd rather stop. Here is how to cancel, how to work out where you subscribed, and what happens afterwards."
 category: "Tools"
 order: 34
-updated: 2026-11-26
+published: 2026-11-26
+updated: 2026-11-29
 image: "/images/articles/34-cancel-chatgpt-subscription.png"
+imageAlt: "A smartphone with a tick on its screen, a coffee and glasses"
 label: "Tools"
 figure: "scene"
 targetQuestion: "how do i cancel chatgpt subscription"

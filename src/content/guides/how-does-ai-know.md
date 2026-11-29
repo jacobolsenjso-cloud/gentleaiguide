@@ -5,9 +5,12 @@ summary: "It can write about almost anything — so where does it get it from? H
 description: "It can write about almost anything — so where does it get it from? A plain-English look at how AI learns, why it sounds so sure, and why it can't read your mind."
 category: "Basics"
 order: 4
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Basics"
 image: "/images/articles/04-how-does-ai-know.png"
+imageAlt: "An open book with dots and shapes rising from its pages"
+shortAnswer: "It predicts which words are likely to come next, based on a huge amount of text. That is why it can sound sure and still be wrong."
 figure: "spot"
 ---
 
@@ -17,13 +20,13 @@ None of those. The real answer is stranger, and once you understand it, a lot of
 
 ## It learned by reading. An enormous amount.
 
-Before you ever typed a word to it, the model (the engine behind the chatbot) was "trained." That means it was shown a staggering quantity of text — most of the public internet, millions of books, articles, forum posts, recipes, manuals — and given one job, over and over, billions of times:
+Before you ever typed a word to it, the model (the engine behind the chatbot) was "trained." That means it was shown a staggering quantity of text — web pages, books, articles, forum posts, recipes, manuals — and given one job, over and over, billions of times:
 
 **Guess the next word.**
 
 Show it "The capital of France is…" and it guesses "Paris." Get it wrong, adjust, try again. Repeat for months on thousands of powerful computers. By the end, it has become extraordinarily good at predicting what words are likely to follow other words — about almost any subject humans have written about.
 
-That's it. That's the whole trick. Everything it does grows out of that one skill.
+That's the heart of it. Companies then train it further, so it follows instructions and answers politely. But almost everything it does grows out of that one skill.
 
 ## Why that makes it feel like it "knows"
 
@@ -39,9 +42,9 @@ This is the part that matters for using it well.
 
 **It doesn't know what happened last week.** Training has a cut-off date. Anything after that, the model has never seen. Ask about this morning's news and it will either tell you it doesn't know, or — worse — guess. Chatbots with search can get around this; ones without can't.
 
-**It doesn't know you.** It cannot see your screen, your other tabs, your files or your previous chats (unless the product has a memory feature, and it will say so). Unless a memory feature is switched on, every new conversation starts cold ([more on that here](/guides/can-ai-remember-me/)). If you want it to help with *your* letter, you have to paste the letter in.
+**It doesn't know you.** It cannot see your screen, your other tabs, your files or your previous chats, unless you share them, connect another service or have a memory feature switched on. Unless a memory feature is switched on, every new conversation starts cold ([more on that here](/guides/can-ai-remember-me/)). If you want it to help with *your* letter, you have to paste the letter in.
 
-**It doesn't have opinions or intentions.** When it says "I think…", that's a figure of speech learned from human writing. There's no one in there thinking. This is comforting when it's rude and important when it's flattering: neither means anything.
+**It doesn't have opinions or intentions.** When it says "I think…", that's a figure of speech learned from human writing. It doesn't mean there is a person in there. This is comforting when it's rude and important when it's flattering: neither means anything.
 
 ## "But it got my question exactly right"
 

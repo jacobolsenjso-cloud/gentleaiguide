@@ -5,15 +5,18 @@ summary: "A complaint, a condolence, a 'no' to a friend. How to use AI to get a 
 description: "A complaint, a condolence, a 'no' to a friend — the letters that sit unwritten for weeks. Here's how to use AI to get a good draft in five minutes, without it sounding like a robot."
 category: "Everyday use"
 order: 10
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Everyday use"
 image: "/images/articles/10-difficult-email.png"
+imageAlt: "A laptop with an envelope above it and a red cup"
+shortAnswer: "Tell the AI what happened and what you want, then ask for changes until it sounds like you. Read it aloud before you send it."
 figure: "scene"
 ---
 
 Everyone has one: the email that's been sitting half-written for three weeks. The complaint to the airline. The note to a friend after a bereavement. The polite "no" to a request you don't want to fulfil. You know what you mean, you just can't find the way in.
 
-This is the single most useful thing AI does for ordinary people. Not because it writes better than you — it doesn't — but because it gets you past the blank page. Here's how to use it well.
+This is one of the most useful things AI does for ordinary people. Not because it writes better than you — it doesn't — but because it gets you past the blank page. Here's how to use it well.
 
 ## The basic method: tell it the situation, not the words
 
@@ -21,7 +24,7 @@ Don't ask "write me an email." Tell it what happened and what you want. Like thi
 
 > "My flight was cancelled last Tuesday and the airline hasn't refunded me after two weeks. I've already emailed once and got an automatic reply. I want a firm but polite email asking for the refund within seven days, and mentioning that I know my rights under the flight compensation rules (EU/UK regulation 261). Keep it short."
 
-That takes thirty seconds to type, and what comes back will be 80% of the way there. The more you tell it about the *situation* — what happened, how you feel, what you want to happen — the less it sounds generic.
+That takes thirty seconds to type, and what comes back is often most of the way there. The more you tell it about the *situation* — what happened, how you feel, what you want to happen — the less it sounds generic.
 
 ## Then: make it sound like you
 
@@ -65,4 +68,9 @@ Everything in [the list of things never to type](/guides/never-type-this/) still
 
 *Second draft. You reply:* "Perfect. Make the first line shorter."
 
-Three minutes. You've written the note you'd been avoiding for a week — and every word in it is true.
+A few minutes. You've written the note you'd been avoiding for a week. Read it once more, and make sure every word in it is true.
+
+## Official sources
+
+- [European Union: air passenger rights](https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm)
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)

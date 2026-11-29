@@ -5,8 +5,11 @@ summary: "Scammers now use AI to copy voices and write perfect emails. The five 
 description: "Scammers now use AI to copy voices, write perfect emails and fake videos. Here are the five tricks you're most likely to meet, and the simple habits that stop all of them."
 category: "Staying safe"
 order: 7
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 image: "/images/articles/07-ai-scams.png"
+imageAlt: "A telephone with a warning triangle above it"
+shortAnswer: "Slow down, hang up and call back on a number you already have. Never pay or click because someone rushes you."
 label: "Staying safe"
 featured: true
 figure: "scene"
@@ -20,11 +23,11 @@ You don't need to understand the technology to protect yourself. You need to rec
 
 **What happens:** You get a call. It's your grandson, or your daughter, and something is wrong — a car accident, an arrest, a hospital abroad. They're upset. They need money now, and they beg you not to tell anyone.
 
-**What's new:** With a few seconds of someone's voice — from a social media video, a voicemail, anything public — AI can now copy it well enough to fool a parent. This is called *voice cloning*. It doesn't mean the scammer knows your family. It means they found a recording and a phone number.
+**What's new:** With a short clip of someone's voice — from a social media video, a voicemail, anything public — AI can now copy it well enough to fool a parent. This is called *voice cloning*. It doesn't mean the scammer knows your family. It means they found a recording and a phone number.
 
 **The tell:** Urgency plus secrecy. Real emergencies survive a five-minute pause. Scams don't.
 
-**What to do:** Say "I'll call you right back," hang up, and call the person on the number you already have for them. Not the number that just called you. If they're fine, you've lost nothing. Many families now agree on a **safe word** — a silly, private word that a caller in trouble must say. A cloned voice won't know it.
+**What to do:** Say "I'll call you right back," hang up, and call the person on the number you already have for them. Not the number that just called you. If they're fine, you've lost nothing. Many families now agree on a **safe word** — a silly, private word that a caller in trouble must say. A cloned voice won't know it. ([More on avoiding AI voice scams.](/guides/avoid-voice-scams/))
 
 ## 2. "Your computer has a problem" — and someone very helpful wants to fix it
 
@@ -32,7 +35,7 @@ You don't need to understand the technology to protect yourself. You need to rec
 
 **What's new:** AI now writes the scripts and the pop-ups, so they sound and look exactly like the real companies. The person on the phone may be reading from an AI-generated script that adapts to what you say.
 
-**The tell:** Nobody at Microsoft or Apple knows your computer has a problem. They don't watch it. They will never call you first.
+**The tell:** Nobody at Microsoft or Apple knows your computer has a problem. They don't watch it. Treat any such call as a scam.
 
 **What to do:** Close the pop-up — turn the computer off if you have to. Hang up on the caller. Never install anything because a stranger asked. If you're worried, call the company yourself, using the number on your bill or their real website.
 
@@ -54,7 +57,7 @@ You don't need to understand the technology to protect yourself. You need to rec
 
 **The tell:** Famous people do not need your money and do not recruit strangers on social media. And no real investment promises a fixed, high, guaranteed return.
 
-**What to do:** Don't click. If you're curious, search the person's name plus "scam" — these fakes are usually well documented within days. Never invest through a link someone sent you.
+**What to do:** Don't click. If you're curious, search the person's name plus "scam" — many of these fakes are soon reported. Never invest through a link someone sent you.
 
 ## 5. The email that finally has no spelling mistakes
 

@@ -5,8 +5,10 @@ summary: "You are — the person who acts on the answer is responsible for check
 description: "An AI can't be sued, sacked or held to account the way a person can. Here's who actually carries the blame when it gets something wrong, and how to protect yourself before that happens."
 category: "Questions"
 order: 23
-updated: 2026-09-15
+published: 2026-09-15
+updated: 2026-11-29
 image: "/images/articles/23-responsible-for-ai-mistakes.png"
+imageAlt: "Scales weighing a smartphone against a key"
 label: "Questions"
 figure: "scene"
 targetQuestion: "who is responsible for ai mistakes"
@@ -20,7 +22,7 @@ An AI can't be held responsible for anything, in the way that word usually works
 
 Responsibility, in the ordinary sense, needs someone who could have done otherwise and who answers for the outcome. An AI chatbot doesn't meet either test. It didn't choose to get something wrong the way a careless tradesman chooses to cut a corner. It produced text that looked plausible, based on patterns in its training, with no understanding of whether it was true.
 
-That's why every AI company's terms of service say, in effect, the same thing: check the output before you rely on it. It's usually written in small print you've scrolled past, but it's the honest position. The company built a tool that's often right and sometimes confidently wrong, told you so in the terms, and left the checking to you.
+That's why AI companies commonly say the same thing in their terms and help pages: check the output before you rely on it. It's usually written in small print you've scrolled past, but it's the honest position. The company built a tool that's often right and sometimes confidently wrong, told you so in the terms, and left the checking to you.
 
 ## Two different situations
 
@@ -30,7 +32,7 @@ It helps to split this into two cases, because the answer is different for each.
 
 This isn't meant to sound harsh. It's the same rule that already applies to anything you read online. The difference is that AI *sounds* far more confident than a stranger's opinion, which is exactly why the checking step matters more, not less.
 
-**2. A company puts AI in front of you** — a bank's chatbot, an airline's booking assistant, a council's automated helpline. Here, you're not choosing to experiment with a new tool; you're being served by one, often without much choice in the matter. If that chatbot gives you wrong information and you act on it in good faith — it confirms a refund that never arrives, say, or gives you an answer that turns out to be against the company's own policy — the company is generally on the hook, not you. They chose to put that system in front of customers, and they're responsible for how it behaves, the same as if a human employee had told you the wrong thing.
+**2. A company puts AI in front of you** — a bank's chatbot, an airline's booking assistant, a council's automated helpline. Here, you're not choosing to experiment with a new tool; you're being served by one, often without much choice in the matter. If that chatbot gives you wrong information and you act on it in good faith — it confirms a refund that never arrives, say, or gives you an answer that turns out to be against the company's own policy — the company may well be responsible. The law differs from country to country. In a Canadian case from 2024, Moffatt v. Air Canada, a tribunal held the airline responsible for wrong information its website chatbot gave a customer. That decision doesn't bind courts elsewhere, but it shows how such a case can end.
 
 The practical difference: keep a record. A screenshot of the chat, or the date and roughly what it said, turns "the chatbot told me something different" into something a human employee can actually act on when you follow up.
 
@@ -54,7 +56,7 @@ Some situations are worth a human from the start, not a chatbot with a human as 
 
 ## The complaint route still works
 
-If a company's AI gave you wrong information and it cost you something, complain the way you always would: contact the company, explain what happened and when, and ask them to put it right. The fact that a machine was involved rather than a person on the phone doesn't remove the company's responsibility for its own service — if anything, most companies are quite aware that a badly behaving chatbot is a problem they need to fix, and complaints are how they find out.
+If a company's AI gave you wrong information and it cost you something, complain the way you always would: contact the company, explain what happened and when, and ask them to put it right. The fact that a machine was involved rather than a person on the phone doesn't automatically let the company off. Complaints are also how companies find out that a chatbot needs fixing.
 
 If you don't get anywhere, the ombudsman or regulator for that industry (banking, energy, telecoms — whichever applies) is the next step, exactly as it would be for any other complaint. [What AI actually is](/guides/what-is-ai/) is worth reading first if any of this still feels like a black box — knowing roughly how these systems work makes it much easier to judge when to trust one and when to double-check.
 

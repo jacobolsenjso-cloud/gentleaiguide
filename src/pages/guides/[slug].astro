@@ -5,19 +5,26 @@ import Base from '../../layouts/Base.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import Blob from '../../components/Blob.astro';
 import { getCollection, render } from 'astro:content';
-import { categoryByName, readingMinutes, formatDate, isPublished } from '../../site';
+import { categoryByName, readingMinutes, formatDate, isPublished, pubDate, webp } from '../../site';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
   return guides.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
 }
 const { guide } = Astro.props;
-const { Content } = await render(guide);
+const { Content, headings } = await render(guide);
+// Indholdsliste (genvej) i artikler med mindst fem afsnit; kildelisten tælles ikke med.
+const toc = headings.filter((h) => h.depth === 2 && h.text !== 'Official sources');
+const kort = toc.find((h) => /^the (short|one-sentence) version$/i.test(h.text));
+const published = pubDate(guide);
+const erRettet = guide.data.updated.getTime() > published.getTime();
 const cat = categoryByName(guide.data.category);
 const all = (await getCollection('guides', isPublished)).sort((a, b) => a.data.order - b.data.order);
 const same = all.filter((a) => a.id !== guide.id && a.data.category === guide.data.category);
 const others = all.filter((a) => a.id !== guide.id && a.data.category !== guide.data.category);
-const next = [...same, ...others].slice(0, 3);
+// Read next: de tre NÆSTE i kategorien, rundt i ring - så hver artikel får lige mange links (før fik kun de tre første dem)
+const efter = [...same.filter((a) => a.data.order > guide.data.order), ...same.filter((a) => a.data.order < guide.data.order)];
+const next = [...efter, ...others].slice(0, 3);
 const spot = guide.data.image ? guide.data.image.replace(/\.png$/, '-spot.png') : null;
 
 // Strukturerede data for artiklen: Article (hvad den er, hvem der står bag,
@@ -33,9 +40,11 @@ const articleSchema = {
   headline: guide.data.title,
   description: guide.data.summary ?? guide.data.description,
   image: guide.data.image ? [`https://gentleaiguide.com${guide.data.image}`] : undefined,
-  datePublished: guide.data.updated.toISOString(),
+  datePublished: published.toISOString(),
   dateModified: guide.data.updated.toISOString(),
   author: { '@id': 'https://gentleaiguide.com/#organization' },
+  // Den person, der læser og godkender hver artikel (står også på About-siden)
+  editor: { '@type': 'Person', name: 'Jacob S. Olsen', url: 'https://gentleaiguide.com/about/' },
   publisher: { '@id': 'https://gentleaiguide.com/#organization' },
   inLanguage: 'en',
   articleSection: guide.data.category,
@@ -56,11 +65,19 @@ const breadcrumbSchema = {
     {cat && <a class="kicker" href={`/category/${cat.slug}/`}>{cat.name}</a>}
     <h1>{guide.data.title}</h1>
     <p class="lede">{guide.data.description}</p>
-    <p class="meta">{formatDate(guide.data.updated)} · {readingMinutes(guide.body)} min read · Written with AI's help, checked by a person</p>
+    <p class="meta">{formatDate(published)}{erRettet && ` · Updated ${formatDate(guide.data.updated)}`} · {readingMinutes(guide.body)} min read · Written with AI's help, reviewed by <a href="/about/">Jacob S. Olsen</a></p>
     {guide.data.figure === 'scene'
-      ? guide.data.image && <img class="article-image" src={guide.data.image} alt="" width="1024" height="640" loading="eager" />
-      : spot && <div class="article-fig"><Blob index={guide.data.order} /><img src={spot} alt="" width="800" height="800" loading="eager" /></div>}
+      ? guide.data.image && <img class="article-image" src={webp(guide.data.image)} alt={guide.data.imageAlt ?? ''} width="1024" height="640" loading="eager" />
+      : spot && <div class="article-fig"><Blob index={guide.data.order} /><img src={webp(spot)} alt={guide.data.imageAlt ?? ''} width="800" height="800" loading="eager" /></div>}
     {guide.data.image && <p class="image-note">AI-generated illustration</p>}
+    {guide.data.shortAnswer && <p class="short-answer"><strong>In short:</strong> {guide.data.shortAnswer}</p>}
+    {toc.length >= 5 && (
+      <details class="toc">
+        <summary>In this article</summary>
+        <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+      </details>
+    )}
+    {kort && <p class="jump"><a href={`#${kort.slug}`}>Jump to {kort.text.charAt(0).toLowerCase() + kort.text.slice(1)}</a></p>}
     <div class="prose"><Content /></div>
   </article>
   <section class="wrap read-next" aria-label="Read next">

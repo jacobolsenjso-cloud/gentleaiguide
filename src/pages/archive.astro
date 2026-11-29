@@ -2,11 +2,11 @@
 // Arkiv: alle artikler efter dato, samlet pr. måned
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
-import { formatDate, isPublished } from '../site';
-const all = (await getCollection('guides', isPublished)).sort((a, b) => b.data.updated.getTime() - a.data.updated.getTime() || b.data.order - a.data.order);
+import { formatDate, isPublished, pubDate } from '../site';
+const all = (await getCollection('guides', isPublished)).sort((a, b) => pubDate(b).getTime() - pubDate(a).getTime() || b.data.order - a.data.order);
 const months = new Map<string, typeof all>();
 for (const a of all) {
-  const key = a.data.updated.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+  const key = pubDate(a).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
   if (!months.has(key)) months.set(key, []);
   months.get(key)!.push(a);
 }
@@ -20,7 +20,7 @@ for (const a of all) {
         <>
           <h2 id={month.toLowerCase().replace(/\s+/g, '-')}>{month}</h2>
           <ul>
-            {items.map((a) => <li><a href={`/guides/${a.id}/`}>{a.data.title}</a> <span style="color:var(--soft);font-size:0.95rem">— {a.data.category} · {formatDate(a.data.updated)}</span></li>)}
+            {items.map((a) => <li><a href={`/guides/${a.id}/`}>{a.data.title}</a> <span style="color:var(--soft);font-size:0.95rem">— {a.data.category} · {formatDate(pubDate(a))}</span></li>)}
           </ul>
         </>
       ))}

@@ -7,15 +7,16 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "illustrate": "node --env-file-if-exists=.env scripts/illustrate.mjs"
+    "illustrate": "node --env-file-if-exists=.env scripts/illustrate.mjs",
+    "check": "node scripts/check-article.mjs && node scripts/watermark.mjs --check"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.6.0",
-    "astro": "^7.2.9"
+    "astro": "^7.2.9",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "playwright": "^1.62.1",
-    "sharp": "^0.35.6"
+    "playwright": "^1.62.1"
   }
 }

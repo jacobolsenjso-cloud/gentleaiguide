@@ -5,8 +5,10 @@ summary: "Look less at the picture and more at where it came from: who posted it
 description: "Fake AI videos are now good enough to fool a quick glance. Here are six calm checks, in order of how well they work, so you can decide what to trust."
 category: "Staying safe"
 order: 21
-updated: 2026-09-15
+published: 2026-09-15
+updated: 2026-11-29
 image: "/images/articles/21-detect-fake-videos.png"
+imageAlt: "A magnifying glass over a video screen"
 label: "Staying safe"
 figure: "scene"
 targetQuestion: "how to detect fake ai videos"
@@ -22,7 +24,7 @@ An AI-made video — often called a *deepfake* — is a video that was generated
 
 A few years ago these were clumsy. Today, at the time of writing, the good ones can pass a quick look on a phone screen, which is exactly where most of us see them. That's why the old advice — "look for blurry edges" — is no longer enough on its own. It's still useful. It's just not the first thing to do.
 
-If you'd like the wider picture of how these tools produce convincing things that aren't true, [how to tell when AI is wrong](/guides/when-ai-is-wrong/) is a good companion to this piece.
+Careless, mass-produced AI posts are a related problem; see [what AI slop is](/guides/what-is-slop/). If you'd like the wider picture of how these tools produce convincing things that aren't true, [how to tell when AI is wrong](/guides/when-ai-is-wrong/) is a good companion to this piece.
 
 ## Check 1: Who posted it, and where?
 
@@ -38,13 +40,13 @@ Tap the account name. Look at when it was created, what else it posts, and wheth
 
 If a well-known person really said something remarkable, other people will be talking about it within hours — newspapers, broadcasters, the person themselves. Search the person's name together with a few words from the video. If the only results are the same clip on the same sort of pages, be very cautious.
 
-Searching the person's name plus the word "fake" or "deepfake" is also worth doing. The most widely shared fakes are usually identified quickly, and you'll often find the original interview that was altered.
+Searching the person's name plus the word "fake" or "deepfake" is also worth doing. Widely shared fakes are often identified, and you may find the original interview that was altered.
 
 ## Check 3: What does it want you to do?
 
 This is the check that protects your money.
 
-A fake video is rarely made for fun. It's made to move you towards something: click a link, "register" for an investment, buy a miracle product, send a donation, or hate someone. So look past the face and ask what the clip is trying to get from you.
+Some fakes are jokes. The harmful ones are made to move you towards something: click a link, "register" for an investment, buy a miracle product, send a donation, or hate someone. So look past the face and ask what the clip is trying to get from you.
 
 Be especially wary when a video of a trusted figure is paired with an offer — guaranteed returns, a limited-time scheme, a cure. Real experts don't recruit strangers through social media adverts, and no honest investment promises a fixed high return. We cover this pattern, and what to do if you've already clicked, in [AI scams aimed at people over 50](/guides/ai-scams/).
 
@@ -68,7 +70,7 @@ If you can, watch on a larger screen and pause the video. Fakes are made to be s
 
 Fakes are built to trigger a feeling — outrage, fear, excitement, urgency — because feeling makes people share before they think. If a video makes your heart race and your finger hover over "share", treat that reaction itself as a signal. The stronger the pull to act immediately, the more the clip deserves a pause.
 
-That pause is your best defence. Make a cup of tea. Come back in ten minutes. Most fakes cannot survive ten minutes of calm attention.
+That pause is your best defence. Make a cup of tea. Come back in ten minutes. A calm second look catches a lot.
 
 ## What if you still can't tell?
 
