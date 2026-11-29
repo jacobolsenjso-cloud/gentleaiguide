@@ -138,7 +138,7 @@ async function generate(n) {
     png = await viaCloudflare(prompt, n);
   }
   if (!png) { process.exitCode = 1; return; } // GitHub-jobbet skal blive rødt, ikke grønt uden billede
-  writeFileSync(file, await maerk(png, false));
+  writeFileSync(file, suffix ? png : await maerk(png, false)); // en prøve (--suffix) mærkes først, når den er valgt
   console.log(`Gemt: ${file}`);
 }
 

@@ -4,9 +4,12 @@ seoTitle: "15 AI words explained in plain English"
 description: "Chatbot, prompt, model, hallucination — the words people throw around, explained once, in plain English, so you never have to nod along again."
 category: "Basics"
 order: 3
+published: 2026-09-04
 updated: 2026-09-04
 label: "Basics"
 image: "/images/articles/03-ai-words-explained.png"
+imageAlt: "A group of people under a cloud of blank word tags"
+shortAnswer: "A prompt is what you type, a model is the engine, and a hallucination is when the AI is confidently wrong."
 figure: "spot"
 ---
 
@@ -61,3 +64,7 @@ Read this once. Then, when your grandson says "I just prompted the model," you'l
 ## If you remember only three
 
 *Prompt* is what you type. *Hallucination* is when it's confidently wrong. *Model* is the engine. With those three, you can follow almost any conversation about AI — and you'll be ahead of most people having it.
+
+## Official sources
+
+- [Google: machine learning glossary](https://developers.google.com/machine-learning/glossary)

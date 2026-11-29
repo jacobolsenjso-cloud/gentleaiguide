@@ -5,9 +5,12 @@ summary: "What ChatGPT actually is, what the free version can do, when paying ma
 description: "The one everyone has heard of. What ChatGPT actually is, what the free version can do, when paying makes sense, and how to have your first conversation in five minutes."
 category: "Tools"
 order: 13
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Tools"
 image: "/images/articles/13-chatgpt-explained.png"
+imageAlt: "A laptop with an empty speech bubble above it"
+shortAnswer: "ChatGPT is a chatbot you type to at chatgpt.com. The free version is enough for most everyday jobs, but check anything important."
 figure: "scene"
 ---
 
@@ -19,7 +22,7 @@ ChatGPT is a website (and an app for phones) where you type a message and get a 
 
 You can ask it questions, ask it to write things, ask it to explain things, or just talk to it. It replies in full sentences, in whatever language you write in, and it remembers what you said earlier in the same conversation.
 
-It is not a person. It is not connected to your computer. It cannot see your screen or your files unless you paste them in. It's a very good text-generating machine with a friendly manner. ([How it "knows" things.](/guides/how-does-ai-know/))
+It is not a person. Used in your web browser, it cannot see your screen or your files unless you share them. It's a very good text-generating machine with a friendly manner. ([How it "knows" things.](/guides/how-does-ai-know/))
 
 ## What it costs
 
@@ -67,11 +70,11 @@ Everything else — voice, image creation, "projects," the settings — you can 
 
 **It can be out of date.** The free version may not know about recent events. If it can search the web, it'll show links; if it doesn't, assume it's working from memory.
 
-**What you type is stored.** Not read by a person, usually — but stored. Keep passwords, ID numbers and other people's private details out of it. There's a setting to stop your chats being used for training; [here's how to find it](/guides/can-ai-remember-me/).
+**What you type is stored.** It may be kept, and in some cases reviewed by people. Keep passwords, ID numbers and other people's private details out of it. There's a setting to stop your chats being used for training; [here's how to find it](/guides/can-ai-remember-me/).
 
 ## Is it the right one for you?
 
-ChatGPT is the most widely used and the most polished. Google's [Gemini](/guides/gemini-explained/) is very similar and may already be on your phone. Microsoft's [Copilot](/guides/copilot-in-windows/) is built into Windows. They can all do the same everyday jobs. Pick one, get comfortable, and don't feel you have to try them all. This one is a fine place to start.
+ChatGPT is one of the best-known chatbots. Google's [Gemini](/guides/gemini-explained/) is very similar and may already be on your phone. Microsoft's [Copilot](/guides/copilot-in-windows/) is built into Windows. They can all do the same everyday jobs. Pick one, get comfortable, and don't feel you have to try them all. This one is a fine place to start.
 
 ## Official sources
 

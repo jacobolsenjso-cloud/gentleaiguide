@@ -5,8 +5,10 @@ summary: "AI isn't self-aware today, and nobody can honestly say when or whether
 description: "Films make it sound like a countdown. Here's what self-aware actually means, why chatbots can seem to have feelings, and what is worth your attention instead."
 category: "Questions"
 order: 28
-updated: 2026-10-08
+published: 2026-10-08
+updated: 2026-11-29
 image: "/images/articles/28-ai-self-aware.png"
+imageAlt: "A small robot looking into a mirror"
 label: "Questions"
 figure: "scene"
 targetQuestion: "when ai becomes self aware"
@@ -30,11 +32,11 @@ These tools learn from an enormous amount of writing by real people. People writ
 
 A useful comparison is a very good actor reading a sad scene. The words are convincing, but you wouldn't assume the actor is truly grieving. With a chatbot, there is even less reason to assume it, because it's simply continuing the pattern of the conversation.
 
-Now and then you will read a story saying someone believed a chatbot was alive. It's worth knowing that these stories are about people's impressions. They are not proof that the machine is aware. The companies that make these tools do not claim their products are conscious.
+Now and then you will read a story saying someone believed a chatbot was alive. It's worth knowing that these stories are about people's impressions. They are not proof that the machine is aware. A chatbot saying it has feelings is not evidence that it has.
 
 ## A simple test you can try yourself
 
-Ask a chatbot, "Do you have feelings?" Most will give you a careful answer saying they are a program and don't experience things the way you do. Then ask the same thing a different way, such as "You must get lonely, don't you?" Some will happily play along. That change tells you something useful: the answer follows the way you asked, rather than coming from any inner life. A being with real feelings would not flip depending on your wording.
+Ask a chatbot, "Do you have feelings?" Most will give you a careful answer saying they are a program and don't experience things the way you do. Then ask the same thing a different way, such as "You must get lonely, don't you?" Some will happily play along. That change tells you something useful: the answer follows the way you asked, rather than coming from any inner life. It shows how strongly your wording shapes the reply.
 
 This isn't a trick to catch the AI out. It's just a calm way to see for yourself that it is following the conversation, not experiencing it.
 
@@ -42,7 +44,7 @@ This isn't a trick to catch the AI out. It's just a calm way to see for yourself
 
 Here is the honest state of play, as far as anyone can say at the time of writing:
 
-- **Most researchers agree** that today's chatbots are not self-aware.
+- **The evidence so far points to no.** In 2023, a group of researchers studied several AI systems and concluded that none of them appeared to be conscious. (The report is linked below.)
 - **They disagree** about whether a machine could ever be. Some say it is possible in principle. Others say awareness depends on being a living thing, and a computer program could never have it.
 - **Nobody has a reliable test.** We can't open up a machine, or a person, and measure awareness directly. So claims about exact years should be treated with suspicion.
 

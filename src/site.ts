@@ -32,6 +32,11 @@ export function readingMinutes(body?: string) {
   return Math.max(1, Math.round(words / 200));
 }
 
+// Udgivelsesdato: rækkefølge på forsiden, i arkivet og i RSS (en rettelse må ikke flytte en gammel artikel øverst)
+export const pubDate = (a: any): Date => a.data.published ?? a.data.updated;
+// Siden viser WebP (laves af astro.config.mjs ved hvert byg); PNG bruges kun til deling (og:image)
+export const webp = (src: string) => src.replace(/\.png$/, '.webp');
+
 export function formatDate(d: Date) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }

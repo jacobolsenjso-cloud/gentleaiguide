@@ -5,8 +5,10 @@ summary: "Hang up, call the person back on a number you already have, and agree 
 description: "AI can now copy a voice from a short recording. Here is how these calls work, how to spot them, and the simple habits that keep you safe even if the voice sounds real."
 category: "Staying safe"
 order: 31
-updated: 2026-11-02
+published: 2026-11-02
+updated: 2026-11-29
 image: "/images/articles/31-avoid-voice-scams.png"
+imageAlt: "A telephone in front of a shield"
 label: "Staying safe"
 figure: "scene"
 targetQuestion: "how to avoid ai voice scams"
@@ -14,7 +16,7 @@ targetQuestion: "how to avoid ai voice scams"
 
 The best way to avoid an AI voice scam is simple: **if a call asks for money or secrets, hang up and call the person back on a number you already have.** Do not use the number that just rang you. A real family member will understand. A scammer cannot answer your call-back.
 
-That one habit beats almost every voice scam, because it does not depend on whether you can tell the voice is fake. Often you can't. This article explains why, and gives you a few more habits to go with it.
+That one habit is a strong defence, because it does not depend on whether you can tell the voice is fake. Often you can't. This article explains why, and gives you a few more habits to go with it.
 
 ## What an AI voice scam actually is
 
@@ -24,7 +26,7 @@ A scammer then uses the copied voice on the phone. The call might sound like you
 
 It helps to know what this does *not* mean. The scammer usually does not know your family well. They often know only a name and a phone number, and have found a recording to match. The cloned voice is a costume, not proof that anyone has been spying on you.
 
-At the time of writing, these calls are still far less common than ordinary scam calls. But they are real, and the same old tricks work better when the voice sounds familiar.
+These calls are real, and the same old tricks work better when the voice sounds familiar.
 
 ## How the call usually goes
 

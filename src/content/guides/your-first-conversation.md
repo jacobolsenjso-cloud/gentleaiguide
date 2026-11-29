@@ -2,11 +2,14 @@
 title: "Your first conversation with an AI, step by step"
 seoTitle: "Your first AI conversation, step by step"
 description: "A calm, click-by-click walkthrough of trying an AI chatbot for the first time — free, safe, and with nothing to install."
+published: 2026-08-31
 updated: 2026-08-31
 order: 2
 category: "Basics"
 label: "Basics"
 image: "/images/articles/02-your-first-conversation.png"
+imageAlt: "An armchair beside small tables with a tablet, a lamp and a cup of tea"
+shortAnswer: "Go to a chatbot such as chatgpt.com, type a question in the box and press Enter. Then ask a follow-up."
 figure: "scene"
 ---
 
@@ -97,3 +100,8 @@ You now know 90% of what daily AI users do: open the page, type in the box,
 read the reply, and ask again. The remaining 10% is judgement — knowing what to
 trust and what to double-check. That's next:
 [is it safe, and what happens to what you type?](/guides/is-it-safe/)
+
+## Official sources
+
+- [Google: use Gemini Apps](https://support.google.com/gemini/answer/13275745)
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)

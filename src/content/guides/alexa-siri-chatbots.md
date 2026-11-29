@@ -5,9 +5,12 @@ summary: "You've had a voice assistant for years. Now there are AI chatbots. Are
 description: "You've had a voice assistant for years. Now there are 'AI chatbots'. Aren't they the same thing? Nearly — and the difference explains why one can set a timer and the other can write a speech."
 category: "Tools"
 order: 16
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Tools"
 image: "/images/articles/16-alexa-siri-chatbots.png"
+imageAlt: "A smart speaker beside a laptop"
+shortAnswer: "Assistants like Alexa and Siri are best at simple commands. Chatbots are best at writing and explaining. The two are merging."
 figure: "spot"
 ---
 
@@ -29,7 +32,7 @@ They're reliable, fast, and limited. They don't really understand you; they reco
 
 So you can ask something nobody has ever asked before — "write a toast for my sister's retirement that mentions her terrible parking" — and get something usable. You can ask a follow-up. You can say "less formal" and it adjusts. It's a conversation.
 
-The trade-off: they don't have a list of reliable actions. Ask ChatGPT to turn on the lamp and it'll explain how lamps work. Ask it what time it is and it may not know. And because it composes rather than looks up, it can be [confidently wrong](/guides/when-ai-is-wrong/) in a way Alexa's timer never is.
+The trade-off: on their own, they don't have a list of reliable actions. Ask an ordinary chatbot to turn on the lamp and it may just explain how lamps work. Ask it what time it is and it may not know. And because it composes rather than looks up, it can be [confidently wrong](/guides/when-ai-is-wrong/) in a way Alexa's timer never is.
 
 ## Which is "better"?
 
@@ -54,10 +57,15 @@ So the Alexa on your counter may one day — or already — be able to hold a co
 
 **Voice assistants listen for their name.** Alexa and Siri are always listening for the wake word — that's how they hear you. They're not meant to record everything, but they do occasionally mishear and start recording. If that bothers you, there's a mute button on the device, and you can review and delete recordings in the app.
 
-**Chatbots keep a written record.** Every conversation is saved in a list you can see, which is convenient — and worth remembering when you're about to type something private. [The usual list applies.](/guides/never-type-this/)
+**Chatbots keep a written record.** Conversations are usually saved in a list you can see, which is convenient — and worth remembering when you're about to type something private. [The usual list applies.](/guides/never-type-this/)
 
-**You don't have to choose.** Keep the assistant for the kitchen timer; use a chatbot on the laptop for the letter. That's what most people end up doing, and it's fine.
+**You don't have to choose.** Keep the assistant for the kitchen timer; use a chatbot on the laptop for the letter. That works well. And if you don't like the voice, [you can usually change it](/guides/female-voice-assistants/).
 
 ## The one-sentence version
 
 An assistant recognises your request and does it if it's on the list; a chatbot understands your request and writes a response — which is why Alexa is better at timers and ChatGPT is better at speeches, and why they're slowly becoming the same thing.
+
+## Official sources
+
+- [Apple: Siri, Dictation and privacy](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: manage your Alexa data](https://www.amazon.com/gp/help/customer/display.html?nodeId=GVSMLJAYMSUTJF2S)

@@ -5,8 +5,10 @@ summary: "Tell the AI who the story is for, what happens and how long it should 
 description: "A chatbot can turn a few sentences into a bedtime tale or a family story in seconds. Here is how to ask, how to make it yours, and what to keep for yourself."
 category: "Everyday use"
 order: 27
+published: 2026-10-01
 updated: 2026-10-01
 image: "/images/articles/27-ai-write-a-story.png"
+imageAlt: "An open storybook with a toy train and a cup of coffee"
 label: "Everyday use"
 figure: "scene"
 targetQuestion: "use ai to write a story"
@@ -92,3 +94,8 @@ Many people find it more fun to write the story together with a grandchild — t
 - Keep private information out, and keep the most heartfelt words for yourself.
 
 If you'd like to see where else this kind of help fits into ordinary life, [ten everyday things AI can genuinely help you with](/guides/everyday-uses/) covers the rest — and if you're still unsure what these tools actually are, start with [what AI actually is](/guides/what-is-ai/).
+
+## Official sources
+
+- [U.S. Copyright Office: copyright and AI](https://www.copyright.gov/ai/)
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)

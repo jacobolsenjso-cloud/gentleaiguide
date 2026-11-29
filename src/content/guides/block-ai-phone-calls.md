@@ -5,14 +5,16 @@ summary: "Turn on your phone's built-in call screening, ask your network for fre
 description: "AI now makes robocalls and scam calls sound more convincing than ever. Here's how to cut most of them off before your phone even rings, using settings you already have."
 category: "Staying safe"
 order: 26
-updated: 2026-09-28
+published: 2026-09-28
+updated: 2026-11-29
 image: "/images/articles/26-block-ai-phone-calls.png"
+imageAlt: "A smartphone with a shield and a cross above it"
 label: "Staying safe"
 figure: "scene"
 targetQuestion: "how to block ai phone calls"
 ---
 
-You block most AI phone calls with settings you already have: your phone's own call-screening feature, a free spam-blocking service from your network provider, and — if you want an extra layer — a call-blocking app. None of these catch everything, because the people behind these calls keep changing numbers. But together they stop the great majority before your phone even rings.
+You block most AI phone calls with settings you already have: your phone's own call-screening feature, a free spam-blocking service from your network provider, and — if you want an extra layer — a call-blocking app. None of these catch everything, because the people behind these calls keep changing numbers. But together they can cut down the number that reach you.
 
 ## What's actually different about these calls
 
@@ -55,7 +57,7 @@ Before you install one, keep two things in mind:
 
 Nothing blocks every call, and you will occasionally still get one. When you do:
 
-- **Don't press any button the recording tells you to**, even one that claims to "remove you from this list." Pressing anything confirms your number is real and active, which usually means more calls, not fewer.
+- **Don't press any button the recording tells you to**, even one that claims to "remove you from this list." Pressing anything can show that your number is in use, and may lead to more calls.
 - **Just hang up.** You don't owe an automated caller — or a scammer pretending not to be one — an explanation.
 - **If a call claims to be your bank, a delivery company, or a government office and asks you to act urgently**, hang up and call them back on a number you already have, from a bill or their real website. Never use a number the caller gives you.
 - **Report the number** if your phone or network gives you an easy way to (often a "Report as spam" option right after the call). This helps the same filters get better for everyone.

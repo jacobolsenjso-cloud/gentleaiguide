@@ -5,8 +5,10 @@ summary: "Partly: AI is trustworthy for drafting and explaining, but not as the 
 description: "AI is neither a liar nor an oracle. Here's what it can be trusted with, what it can't, and a simple way to decide which is which before you rely on an answer."
 category: "Questions"
 order: 33
-updated: 2026-11-16
+published: 2026-11-16
+updated: 2026-11-29
 image: "/images/articles/33-trustworthy-or-not.png"
+imageAlt: "Brass scales on a table with cups and glasses"
 label: "Questions"
 figure: "scene"
 targetQuestion: "is ai trustworthy"
@@ -22,7 +24,7 @@ A chatbot such as ChatGPT or Gemini doesn't look up an answer the way you'd look
 
 The tricky part is the tone. A person who isn't sure usually shows it — they hesitate, they say "I think", they look a bit uncomfortable. AI doesn't do that reliably. A made-up date and a correct one come out in exactly the same calm, confident voice. If you want the longer explanation of where its answers come from, [what AI actually is](/guides/what-is-ai/) covers it in plain English.
 
-There's a second thing worth knowing. Chatbots are built to be helpful and agreeable. If you push back on a correct answer firmly enough, some will cave in and agree with you. If you ask a leading question — "this is a good investment, isn't it?" — you may get the answer you were hinting at rather than an honest one. That's not dishonesty in the human sense. It's a tool that leans towards pleasing whoever is typing.
+There's a second thing worth knowing. Chatbots tend to be helpful and agreeable. If you push back on a correct answer firmly enough, some will cave in and agree with you. If you ask a leading question — "this is a good investment, isn't it?" — you may get the answer you were hinting at rather than an honest one. That's not dishonesty in the human sense. It's a tool that leans towards pleasing whoever is typing.
 
 ## What you can reasonably trust it with
 

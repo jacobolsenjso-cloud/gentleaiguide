@@ -5,8 +5,10 @@ summary: "The best way is to start with one small, useful task on a free chatbot
 description: "Learning AI later in life doesn't need a course or a computer science degree — just one small step at a time. Here's a sensible way to begin, and what you can safely skip."
 category: "Basics"
 order: 25
-updated: 2026-09-24
+published: 2026-09-24
+updated: 2026-11-29
 image: "/images/articles/25-learning-ai-for-seniors.png"
+imageAlt: "An older person in an armchair reading a tablet"
 label: "Basics"
 figure: "scene"
 targetQuestion: "how to learn ai for seniors"
@@ -42,11 +44,11 @@ If a session goes badly — a confusing answer, a page that looks different from
 
 One thing that puts people off learning anything new later in life is the worry that they're asking something "everyone already knows." With AI, that worry doesn't apply in the way you'd expect: it changes often enough, and unevenly enough, that plenty of confident younger users don't actually know how it works either — they've just used it more, on fewer things.
 
-If you have a grandchild, child, or friend who already uses AI chatbots, it's worth asking them to sit with you for ten minutes rather than explaining it in writing. Watching someone type a question and get a reply, then rephrase it when the answer isn't quite right, teaches the rhythm of it faster than reading about it ever will. And you may well ask a question that gets them thinking too — "can it get things wrong?" is a fair one, and the honest answer is yes, sometimes confidently so, which is worth knowing from the start. [How to tell when AI is wrong](/guides/when-ai-is-wrong/) covers that properly.
+If you have a grandchild, child, or friend who already uses AI chatbots, it's worth asking them to sit with you for ten minutes rather than explaining it in writing. Watching someone type a question and get a reply, then rephrase it when the answer isn't quite right, teaches the rhythm of it faster than reading about it ever will. And you may well ask a question that gets them thinking too — "can it get things wrong?" is a fair one, and the honest answer is yes, sometimes confidently so, which is worth knowing from the start. [How to tell when AI is wrong](/guides/when-ai-is-wrong/) covers that properly. If schoolwork comes up, see [your grandchild's homework and AI](/guides/grandchilds-homework/).
 
 ## Learning it safely as you go
 
-You don't need to learn "AI safety" as a separate topic before you begin — you can pick it up alongside the ordinary tasks. The one habit worth building early: don't type anything into a chatbot that you wouldn't want a stranger to read, such as full account numbers, passwords, or your National Insurance number. Beyond that, the honest answer is that most everyday questions — recipes, letters, messages, explanations — carry no real risk at all.
+You don't need to learn "AI safety" as a separate topic before you begin — you can pick it up alongside the ordinary tasks. The one habit worth building early: don't type anything into a chatbot that you wouldn't want a stranger to read, such as full account numbers, passwords, or your National Insurance number. Beyond that, the honest answer is that most everyday questions — recipes, letters, messages, explanations — carry very little risk.
 
 As you get more comfortable, you'll naturally start noticing things: which kinds of questions it answers well, which it fumbles, when it's worth double-checking an answer against something else. That noticing is the actual learning. It happens on its own, through use, not through reading a guide like this one twice.
 
@@ -62,3 +64,7 @@ Once one or two tasks feel completely ordinary, you can widen out — try a diff
 - Asking someone who already uses it to show you for ten minutes helps more than reading about it.
 - Never type passwords or full account numbers into a chatbot; almost everything else is low-risk.
 - There's no finish line. Widen out only when you feel like it.
+
+## Official sources
+
+- [University of Helsinki and MinnaLearn: Elements of AI, a free course](https://www.elementsofai.com/)

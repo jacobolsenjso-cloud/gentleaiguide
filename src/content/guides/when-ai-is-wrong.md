@@ -2,11 +2,14 @@
 title: "How to tell when AI is wrong (because sometimes it is)"
 seoTitle: "How to tell when AI is wrong"
 description: "AI answers with total confidence even when it's mistaken. Here's why that happens and the simple habits that protect you."
-updated: 2026-08-31
+published: 2026-08-31
+updated: 2026-11-29
 order: 6
 category: "Staying safe"
 label: "Staying safe"
 image: "/images/articles/06-when-ai-is-wrong.png"
+imageAlt: "Scales with a tick on one side and a question mark on the other"
+shortAnswer: "It sounds just as sure when it is wrong. Check anything about health, money, the law or recent news somewhere else."
 figure: "spot"
 ---
 
@@ -60,16 +63,14 @@ A dull dinner suggestion costs nothing. A wrong pill interaction does.
 
 Ask a chatbot about something you know deeply — your trade, your town's
 history, a craft you've practised for decades. Read carefully. You'll likely
-find it's 90% impressively right and 10% subtly off. **That ratio is its
-character reference.** Assume the same ratio on subjects where you *can't*
-spot the 10% — that's exactly where the habits above earn their keep.
+find it impressively right in many places and subtly off in others. **That is its character reference.** Assume the same mix on subjects where you *can't* spot the slips — that's exactly where the habits above earn their keep.
 
 ## Don't let this put you off
 
 None of this makes AI useless — it makes it *human-shaped* in its flaws. You
 already know how to deal with a brilliant friend who occasionally gets details
 wrong: you enjoy the brilliance and verify the details. Do the same here, and
-you'll get the best of it with very little of the risk. Now for the fun part:
+you'll get the best of it with very little of the risk. If you'd like to go further, see [whether AI is trustworthy](/guides/trustworthy-or-not/) and [who is responsible when it gets something wrong](/guides/responsible-for-ai-mistakes/). Now for the fun part:
 [ten everyday things AI can genuinely help you with](/guides/everyday-uses/).
 
 ## Official sources

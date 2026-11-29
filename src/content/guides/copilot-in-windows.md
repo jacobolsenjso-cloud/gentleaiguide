@@ -5,9 +5,12 @@ summary: "A new icon appeared on your taskbar, maybe a new key too. That's Copil
 description: "One day a new icon appeared on your taskbar, and maybe a new key on your keyboard. That's Copilot, Microsoft's AI. What it does, what it can't do, and how to turn it off if you'd rather not."
 category: "Tools"
 order: 15
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Tools"
 image: "/images/articles/15-copilot-in-windows.png"
+imageAlt: "A plain laptop"
+shortAnswer: "Copilot is Microsoft's chatbot in Windows. You don't have to use it, and you can hide it or often remove it."
 figure: "scene"
 ---
 
@@ -32,15 +35,15 @@ What makes it different is only *where it lives*: built into Windows, one click 
 
 The name "Copilot" suggests it's flying the computer with you. It isn't, really.
 
-- It **can't see what's on your screen** unless you deliberately switch on its "Vision" feature and share a window with it. It never looks on its own.
+- It **can't see what's on your screen** unless you deliberately switch on its "Vision" feature and share a window with it. According to Microsoft, Vision is something you choose to turn on.
 - It **won't rummage through your files** on its own. Newer versions can find and open a file if you ask — but only when you ask.
-- It **can't read your email** or your documents unless you paste them in.
+- It **can't read your email** or your documents unless you paste them in or connect them.
 
-Microsoft has been adding features that let it do more of this, and they change often. But as a rule: if you didn't paste it in, it doesn't know about it. This is a good thing for your privacy, and worth knowing so you don't expect magic.
+Microsoft has been adding features that let it do more of this, and they change often. But as a rule: if you didn't paste it in or connect it, it doesn't know about it. This is a good thing for your privacy, and worth knowing so you don't expect magic.
 
 ## Do you have to use it?
 
-No. It sits there. If you never click it, it does nothing. The key on the keyboard just opens it — pressing it by accident is harmless; close the window and carry on.
+No. It sits there. You can simply leave it alone. The key on the keyboard just opens it — pressing it by accident is harmless; close the window and carry on.
 
 ## If you'd rather it went away
 
@@ -64,7 +67,7 @@ None of these steps break anything. You can undo them.
 
 ## The short version
 
-Copilot is Microsoft's chatbot, pre-installed in Windows. It's fine, it's optional, and it isn't secretly running your computer. Use it if it's handy; hide it if it isn't. Either way, nothing bad happens.
+Copilot is Microsoft's chatbot, pre-installed in Windows. It's fine, it's optional, and it isn't running your computer for you. Use it if it's handy; hide it if it isn't. Either way, nothing bad happens.
 
 ## Official sources
 

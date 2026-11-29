@@ -5,15 +5,18 @@ summary: "Official letters are written to be correct, not understood. How to pas
 description: "Official letters are written to be correct, not to be understood. Here's how to paste one into an AI and get it back in plain English — safely, with your personal details left out."
 category: "Everyday use"
 order: 12
-updated: 2026-09-04
+published: 2026-09-04
+updated: 2026-11-29
 label: "Everyday use"
 image: "/images/articles/12-explain-this-letter.png"
+imageAlt: "A sealed green envelope with a letter beside it"
+shortAnswer: "Blank out your personal details, paste the letter and ask what it wants you to do, and by when."
 figure: "spot"
 ---
 
 You know the letter. Two pages from the bank, the tax office, the hospital or the council. Long sentences, capital letters, phrases like "pursuant to" and "notwithstanding." You read it twice and you're still not sure what they actually want you to *do*.
 
-This is a job AI is genuinely good at. Not "sort of useful" — good. Turning official language into plain language is close to what it was built for. Here's how to do it, and how to do it without handing over things you shouldn't.
+This is a job AI is genuinely good at. Not "sort of useful" — good. Turning official language into plain language suits it well. Here's how to do it, and how to do it without handing over things you shouldn't.
 
 ## The basic move
 
@@ -46,14 +49,14 @@ The AI can explain that perfectly well without knowing you're Margaret from Elm 
 The first answer is the summary. The follow-ups are where the real value is:
 
 - **"What happens if I ignore this?"** — Often the most important question, and letters rarely say it plainly.
-- **"Is this urgent?"** — Official letters make everything sound urgent. AI will usually tell you honestly whether it's a "this week" or a "when you get round to it."
+- **"Is this urgent?"** — Official letters make everything sound urgent. AI can help you judge whether it's a "this week" or a "when you get round to it."
 - **"What does [specific phrase] mean?"** — "Pursuant to Section 4.2," "we reserve the right," "your provisional assessment." Ask about each one.
 - **"Write me a short reply saying I need more time."** — Or "…asking them to explain the charge." (See [writing a difficult email](/guides/difficult-email/).)
 - **"What should I ask them when I ring?"** — It'll give you a short list, so the phone call goes better.
 
 ## Three kinds of letter, and what to watch for
 
-**From the bank or a company.** AI is reliable here. The language is standard, the patterns are strong. Do double-check any *figure* it repeats — it can mistype a number just as you might.
+**From the bank or a company.** AI is usually good here, because the language is standard. Do double-check any *figure* it repeats — it can mistype a number just as you might.
 
 **From the doctor or hospital.** AI is good at translating medical terms into plain English — "what is a 'benign lesion'?" — and it will do it without the fifteen-second appointment pressure. But it does not know your case. Use it to understand the letter so that you can ask your doctor better questions, not instead of asking. ([More on AI and health.](/guides/ai-and-my-doctor/))
 

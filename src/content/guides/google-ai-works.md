@@ -5,8 +5,10 @@ summary: "Google's AI reads patterns in huge amounts of text and writes a summar
 description: "That summary at the top of Google, the sparkle symbol in Gmail, the assistant on your phone: they are all the same kind of tool. Here is how it works, in plain English."
 category: "Tools"
 order: 29
+published: 2026-10-15
 updated: 2026-10-15
 image: "/images/articles/29-google-ai-works.png"
+imageAlt: "A magnifying glass showing a light bulb over an open book"
 label: "Tools"
 figure: "scene"
 targetQuestion: "how does google ai work"
