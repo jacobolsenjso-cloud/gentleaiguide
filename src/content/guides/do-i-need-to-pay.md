@@ -59,7 +59,7 @@ This is the practical part.
 
 ## How to check what you're paying now
 
-- **ChatGPT:** click your name (bottom left) → *Settings* → *Account* → *Manage* next to your plan.
+- **ChatGPT:** click your name (bottom left) → *Settings* → *Billing*.
 - **Gemini:** it's part of your Google account → *Subscriptions* at one.google.com.
 - **Copilot:** account.microsoft.com → *Services & subscriptions*.
 - **Anything via your phone:** phone *Settings* → search "subscriptions."
