@@ -67,3 +67,9 @@ Nothing blocks every call, and you will occasionally still get one. When you do:
 - If you still want more protection, add a well-reviewed call-blocking app from your phone's official app store.
 - Never press a button or call back a number the caller gave you — hang up and use a number you already trust.
 - No system is perfect, but these three steps together stop most of it. [Read more on recognising the scams that do get through](/guides/ai-scams/), and on [what's actually safe to share](/guides/is-it-safe/) if a call does turn into a conversation.
+
+## Official sources
+
+- [FTC (US): how to block unwanted calls](https://consumer.ftc.gov/articles/how-block-unwanted-calls)
+- [Apple: manage unknown callers on iPhone](https://support.apple.com/en-us/111106)
+- [Google: Call Screen in the Phone app](https://support.google.com/phoneapp/answer/9118387)

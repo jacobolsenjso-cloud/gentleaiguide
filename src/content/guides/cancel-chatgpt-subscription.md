@@ -98,3 +98,8 @@ If you'd like a second pair of eyes, there's no shame in asking a family member 
 - You usually keep the paid features until the end of the month you've paid for, then drop back to the free version.
 - Keep the confirmation email until the next billing date passes with no charge.
 - Never phone a "support" number from a search, and never cancel through a link in an unexpected email.
+
+## Official sources
+
+- [OpenAI: cancelling your ChatGPT subscription](https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription)
+- [FTC (US): free trials and auto-renewals](https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions)

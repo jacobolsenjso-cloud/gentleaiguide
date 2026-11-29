@@ -63,3 +63,7 @@ None of this is required. The point is only that it's *your* choice — and now 
 ## The short version
 
 Gemini is Google's chatbot. It's free, it's good, and it may already be in your phone. Use it on purpose at gemini.google.com, treat the search summaries with the same healthy caution as any AI, and keep your personal details out of it — same as the others.
+
+## Official sources
+
+- [Google: Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)

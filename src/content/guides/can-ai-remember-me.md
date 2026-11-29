@@ -65,3 +65,10 @@ You don't need a reason. Some people prefer to use these tools without an accoun
 ## The short version
 
 Within a chat, it remembers. Between chats, only if the memory feature is on — and you can see and delete what it's noted. The company stores your conversations and may use them for training unless you switch that off. Three settings, five minutes, and you've closed every door you'd want closed.
+
+## Official sources
+
+- [OpenAI: memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)
+- [Google: Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+- [Microsoft: privacy FAQ for Copilot](https://support.microsoft.com/en-us/topic/privacy-faq-for-microsoft-copilot-27b3a435-8dc9-4b55-9a4b-58eeb9647a7f)

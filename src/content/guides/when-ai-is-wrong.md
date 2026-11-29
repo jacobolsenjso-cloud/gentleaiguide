@@ -71,3 +71,7 @@ already know how to deal with a brilliant friend who occasionally gets details
 wrong: you enjoy the brilliance and verify the details. Do the same here, and
 you'll get the best of it with very little of the risk. Now for the fun part:
 [ten everyday things AI can genuinely help you with](/guides/everyday-uses/).
+
+## Official sources
+
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)

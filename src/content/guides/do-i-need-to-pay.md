@@ -73,3 +73,8 @@ Free isn't quite free: the companies use your conversations to improve their sys
 ## The short version
 
 Use the free version. Give it a month. If you keep hitting limits or wishing it were cleverer, that's the moment to consider paying — and not before. And check your subscriptions once a year, because "I don't remember subscribing to that" is the most common way anyone ends up paying for AI.
+
+## Official sources
+
+- [FTC (US): free trials and auto-renewals](https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions)
+- [OpenAI: cancelling your ChatGPT subscription](https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription)

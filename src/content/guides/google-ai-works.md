@@ -85,3 +85,8 @@ If you want to try the AI on purpose, with no pressure, our guide to [your first
 - Use the summary to get started, and a trusted website or a real person to be sure.
 - For health, money and legal questions, always check with a human.
 - You can ignore the AI box at any time. The ordinary search results are still there.
+
+## Official sources
+
+- [Google: AI Overviews in Google Search](https://support.google.com/websearch/answer/14901683)
+- [Google: Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)

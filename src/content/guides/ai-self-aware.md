@@ -71,3 +71,7 @@ And if you simply want to see for yourself how ordinary these tools are, try [yo
 - Be wary of confident dates and dramatic headlines.
 - The real risks now are wrong answers and scams, not machines with feelings.
 - Treat AI as a tool: useful, friendly-sounding, and worth checking.
+
+## Official sources
+
+- [Research paper: consciousness in artificial intelligence (2023)](https://arxiv.org/abs/2308.08708)

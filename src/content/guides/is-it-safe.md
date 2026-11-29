@@ -89,3 +89,10 @@ Type freely about everyday things, keep the sensitive numbers out, and save
 your real vigilance for urgent requests involving money — wherever they come
 from. Next, the skill that separates wise users from everyone else:
 [how to tell when AI is wrong](/guides/when-ai-is-wrong/).
+
+## Official sources
+
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)
+- [Google: Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+- [FTC (US): how to recognise phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)
+- [National Cyber Security Centre (UK): spot and report phishing](https://www.ncsc.gov.uk/collection/phishing-scams)

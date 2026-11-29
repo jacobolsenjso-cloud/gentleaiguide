@@ -5,7 +5,8 @@
     "painterly": "Warm, softly painted editorial illustration with real depth: gentle natural daylight, soft shadows, subtle brush texture, realistic human proportions and calm expressions. Colour mood: cream and warm sand tones, deep teal accents, a touch of burnt amber; never garish. Characters are adults aged 55-70, drawn with dignity and warmth, modern everyday clothing, varied appearances. Absolutely no text, letters, numbers, lettering or writing anywhere in the image — not on screens, paper, cables, walls or clothing. No logos. One clear subject, uncluttered background, quiet domestic setting.",
     "photo": "Natural, warm editorial photograph, soft window daylight, shallow depth of field, calm and dignified mood, candid not posed. Colour mood: cream and warm neutrals with a hint of teal and amber in the scene. Subjects are adults aged 55-70, varied appearances, modern everyday clothing. No text, no logos, no readable words on any screen or paper. One clear subject, uncluttered background, quiet domestic setting. 35mm lens look.",
     "spot": "Flat vector illustration, clean and modern editorial style, like a contemporary magazine infographic. Simple geometric shapes with smooth flat colour fills, minimal thin outlines or none, no gradients, no brush texture, no painterly shading. Bright but harmonious palette: deep teal (#0F766E), soft teal (#7FC4BB), warm amber (#D97706), soft coral (#F08A7E), navy (#1F2A44) for details, cream and sand neutrals. Composition sits on a completely plain pure white background with generous empty space around it; no frame, no border. If people appear they are adults aged 55-70, drawn with dignity and warmth, simple friendly faces, modern everyday clothing, varied appearances. Absolutely no text, letters, numbers or logos anywhere, not on screens, papers or signs. ONE isolated subject only, centred, nothing else around it, no floor line, no scene. One clear idea per image.",
-    "flat2": "Flat vector illustration, clean and modern editorial style, like a contemporary magazine infographic. Simple geometric shapes with smooth flat colour fills, minimal thin outlines or none, no gradients, no brush texture, no painterly shading. Bright but harmonious palette: deep teal (#0F766E), soft teal (#7FC4BB), warm amber (#D97706), soft coral (#F08A7E), navy (#1F2A44) for details, cream and sand neutrals. Composition sits on a completely plain pure white background with generous empty space around it; no frame, no border. If people appear they are adults aged 55-70, drawn with dignity and warmth, simple friendly faces, modern everyday clothing, varied appearances. Absolutely no text, letters, numbers or logos anywhere, not on screens, papers or signs. One clear idea per image."
+    "flat2": "Flat vector illustration, clean and modern editorial style, like a contemporary magazine infographic. Simple geometric shapes with smooth flat colour fills, minimal thin outlines or none, no gradients, no brush texture, no painterly shading. Bright but harmonious palette: deep teal (#0F766E), soft teal (#7FC4BB), warm amber (#D97706), soft coral (#F08A7E), navy (#1F2A44) for details, cream and sand neutrals. Composition sits on a completely plain pure white background with generous empty space around it; no frame, no border. If people appear they are adults aged 55-70, drawn with dignity and warmth, simple friendly faces, modern everyday clothing, varied appearances. Absolutely no text, letters, numbers or logos anywhere, not on screens, papers or signs. One clear idea per image.",
+    "objects": "Flat vector illustration, clean and modern editorial style, like a contemporary magazine infographic. Simple geometric shapes with smooth flat colour fills, minimal thin outlines or none, no gradients, no brush texture, no painterly shading. Bright but harmonious palette: deep teal (#0F766E), soft teal (#7FC4BB), warm amber (#D97706), soft coral (#F08A7E), navy (#1F2A44) for details, cream and sand neutrals. Composition sits on a completely plain pure white background with generous empty space around it; no frame, no border. Absolutely no text, letters, numbers or logos anywhere, not on screens, papers or signs. Still life of objects only, no people, no hands, no faces. One clear idea per image."
   },
   "articles": {
     "1": {
@@ -34,7 +35,7 @@
     },
     "7": {
       "slug": "ai-scams",
-      "motif": "A vintage teal landline telephone with a shadowy grey silhouette rising from the receiver like smoke, and a large open palm held up in front of it in a calm halt gesture, no faces, no words, no signs"
+      "motif": "A teal vintage landline telephone with its receiver off the hook lying beside it, a round amber warning triangle floating above it with no symbol inside, objects only, no people, no hands, no words, no numbers"
     },
     "8": {
       "slug": "never-type-this",
@@ -62,11 +63,11 @@
     },
     "14": {
       "slug": "gemini-explained",
-      "motif": "A smartphone with a small glowing four-point star in the corner of its search bar, an older man's hand holding it and noticing the star"
+      "motif": "A single smartphone standing upright with a plain blank screen showing one large glowing amber four-point star, objects only, no people, no hands, no text"
     },
     "15": {
       "slug": "copilot-in-windows",
-      "motif": "A laptop keyboard seen from above with one extra key glowing softly in teal, a small raised eyebrow icon above it, no people"
+      "motif": "A plain closed-view laptop seen from the front with one glowing teal round button beside it, objects only, no people, no hands, no letters, no keyboard labels"
     },
     "16": {
       "slug": "alexa-siri-chatbots",
@@ -78,7 +79,7 @@
     },
     "18": {
       "slug": "grandchilds-homework",
-      "motif": "A grandmother and a teenager at a kitchen table both smiling at one laptop, a school notebook and an apple on the table"
+      "motif": "A kitchen table with an open plain laptop without any logo, a stack of two school notebooks, a pencil and a red apple, objects only, no people, no hands, no brand"
     },
     "19": {
       "slug": "do-i-need-to-pay",
@@ -86,7 +87,7 @@
     },
     "20": {
       "slug": "can-ai-remember-me",
-      "motif": "A tablet screen with a soft cloud of small memory dots dissolving into sparkles as a finger presses a large friendly cross, no faces"
+      "motif": "A tablet with a plain teal screen, small round memory dots drifting off it and fading into sparkles, objects only, no people, no hands, no text"
     },
     "21": {
       "slug": "detect-fake-videos",
@@ -98,7 +99,7 @@
     },
     "23": {
       "slug": "responsible-for-ai-mistakes",
-      "motif": "A pair of old-fashioned brass balance scales resting on a wooden desk, a smartphone lying flat on one side and a single house key resting on the other, the two sides level and calm, warm daylight"
+      "motif": "A pair of brass balance scales, two pans hanging from chains on a horizontal beam, a smartphone in the left pan and a house key in the right pan, level, on a wooden desk, objects only, no people"
     },
     "24": {
       "slug": "female-voice-assistants",
@@ -142,7 +143,7 @@
     },
     "34": {
       "slug": "cancel-chatgpt-subscription",
-      "motif": "A smartphone lying face up on a wooden table with a large friendly round green tick mark glowing on its plain blank screen, a pair of scissors resting beside a small blank paper card, a cup of tea and reading glasses nearby, warm daylight, calm mood, objects only, smooth plain surfaces"
+      "motif": "A smartphone lying face up on a table with a large round green tick mark on its plain screen, a cup of tea beside it, objects only, no scissors, no glasses, no hands, no text"
     }
   },
   "spots": {

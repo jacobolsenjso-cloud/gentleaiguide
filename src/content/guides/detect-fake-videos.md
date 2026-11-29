@@ -89,3 +89,7 @@ You may see websites or apps that promise to tell you whether a video is AI-made
 - Ask what the video wants from you. Money, clicks or outrage are the giveaway.
 - Only then look at the picture: mouth, hands, edges, background.
 - When in doubt, do nothing. Don't share, don't click, don't pay — and ask someone you trust.
+
+## Official sources
+
+- [MIT Media Lab: Detect DeepFakes](https://www.media.mit.edu/projects/detect-fakes/overview/)
