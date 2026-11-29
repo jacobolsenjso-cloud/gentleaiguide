@@ -153,7 +153,7 @@ async function generateSpot(key) {
     ? resolve(dir, `${String(Number(key)).padStart(2, '0')}-${cfg.articles[String(Number(key))].slug}-spot.png`)
     : resolve(dir, `${key}.png`);
   if (existsSync(file) && !force) { console.log(`Springer over ${file} (findes allerede)`); return; }
-  const prompt = `${cfg.styles.spot}\n\nSubject: ${motif}`;
+  const prompt = `${cfg.styles.objects} ONE isolated subject only, centred, no floor line, no scene.\n\nSubject: ${motif}`;
   console.log(`Laver spot "${key}" via ${provider} …`);
   const png = provider === 'gemini' ? await viaGemini(prompt, key) : await viaCloudflare(prompt, key);
   if (!png) { process.exitCode = 1; return; } // GitHub-jobbet skal blive rødt, ikke grønt uden billede
