@@ -65,3 +65,7 @@ None of these steps break anything. You can undo them.
 ## The short version
 
 Copilot is Microsoft's chatbot, pre-installed in Windows. It's fine, it's optional, and it isn't secretly running your computer. Use it if it's handy; hide it if it isn't. Either way, nothing bad happens.
+
+## Official sources
+
+- [Microsoft: privacy FAQ for Copilot](https://support.microsoft.com/en-us/topic/privacy-faq-for-microsoft-copilot-27b3a435-8dc9-4b55-9a4b-58eeb9647a7f)

@@ -73,3 +73,7 @@ If a post asks you for money, a password, a bank card number or personal details
 - Odd details, vague writing and a strong emotional pull are common signs.
 - Check who posted it, and whether trusted sources agree.
 - When in doubt, do not share it, do not click and do not pay. Ask someone you trust.
+
+## Official sources
+
+- [Merriam-Webster: "slop", Word of the Year 2025](https://www.merriam-webster.com/wordplay/word-of-the-year)

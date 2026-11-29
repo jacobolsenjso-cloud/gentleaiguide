@@ -88,3 +88,8 @@ It's sensible to expect that AI will keep getting better at many things, and als
 - Ask yourself "what happens if this is wrong?" If the answer is serious, check with a person or an official source.
 - Trusting its answers and trusting it with your details are two separate questions. Never type passwords, card numbers or private medical details.
 - Asking "how sure are you?" or trying the question again in a fresh chat are quick ways to spot a shaky answer.
+
+## Official sources
+
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)
+- [Google: AI Overviews in Google Search](https://support.google.com/websearch/answer/14901683)

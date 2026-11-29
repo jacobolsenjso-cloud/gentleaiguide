@@ -49,3 +49,8 @@ Whichever voice you choose, it's worth keeping one thing separate in your mind: 
 - You can change the voice on Siri, Alexa and Google Assistant through their settings menus.
 - Text chatbots like ChatGPT usually have no voice at all unless you switch one on, and often offer a real choice when you do.
 - The voice tells you nothing about how accurate the assistant is — check what matters, regardless of how it sounds.
+
+## Official sources
+
+- [UNESCO: "I'd blush if I could", a report on gender and digital skills](https://unesdoc.unesco.org/ark:/48223/pf0000367416)
+- [Apple: change the Siri voice or language](https://support.apple.com/en-us/120499)

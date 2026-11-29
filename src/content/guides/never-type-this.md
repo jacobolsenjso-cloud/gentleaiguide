@@ -66,3 +66,9 @@ You may be reading this and thinking of something you typed last month. Don't pa
 **Careful:** full name + address together · detailed health history · exact money figures · photos of documents or people.
 
 **The test:** would I say this to a helpful stranger at a library desk? If yes, type away.
+
+## Official sources
+
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)
+- [Google: Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+- [Microsoft: privacy FAQ for Copilot](https://support.microsoft.com/en-us/topic/privacy-faq-for-microsoft-copilot-27b3a435-8dc9-4b55-9a4b-58eeb9647a7f)

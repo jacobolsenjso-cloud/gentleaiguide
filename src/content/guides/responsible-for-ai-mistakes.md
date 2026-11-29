@@ -65,3 +65,8 @@ If you don't get anywhere, the ombudsman or regulator for that industry (banking
 - If a company puts AI in front of you as part of its service, the company is responsible for what it tells you — keep a record and complain the normal way if it gets something wrong.
 - For money, legal or health decisions, use AI to prepare, not to decide. Bring in a real person for anything that matters.
 - A confident-sounding answer isn't the same as a correct one. That's true of AI, and it was true of confident-sounding people long before AI existed.
+
+## Official sources
+
+- [Civil Resolution Tribunal (Canada): Moffatt v. Air Canada, a case about a company's chatbot](https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do)
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)

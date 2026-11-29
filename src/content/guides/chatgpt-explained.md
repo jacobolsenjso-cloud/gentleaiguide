@@ -72,3 +72,8 @@ Everything else — voice, image creation, "projects," the settings — you can 
 ## Is it the right one for you?
 
 ChatGPT is the most widely used and the most polished. Google's [Gemini](/guides/gemini-explained/) is very similar and may already be on your phone. Microsoft's [Copilot](/guides/copilot-in-windows/) is built into Windows. They can all do the same everyday jobs. Pick one, get comfortable, and don't feel you have to try them all. This one is a fine place to start.
+
+## Official sources
+
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)

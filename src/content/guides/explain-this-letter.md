@@ -74,3 +74,8 @@ Notice that last answer. A good chatbot tells you when the letter *doesn't* cont
 ## The one thing to remember
 
 AI is a brilliant translator of officialese. It is not the office that sent the letter. Let it tell you what the letter *says*; let the sender tell you what's *true today*.
+
+## Official sources
+
+- [FTC (US): how to recognise phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)
+- [OpenAI: data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq)

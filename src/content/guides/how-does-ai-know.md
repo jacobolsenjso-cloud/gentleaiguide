@@ -63,3 +63,7 @@ And the uses to be careful with: anything where a confident wrong answer would c
 ## The one-sentence version
 
 AI answers by predicting words, based on patterns from an enormous amount of human writing — which is why it's fluent about everything, right about most things, and unable to tell you which is which.
+
+## Official sources
+
+- [OpenAI: does ChatGPT tell the truth?](https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth)

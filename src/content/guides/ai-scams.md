@@ -86,3 +86,11 @@ It happens to intelligent, careful people every day — the scams are designed b
 ## One last thing
 
 Reading this article doesn't make you paranoid. It makes you the person at the table who says, "Hang on — let's just ring them back first." That person saves other people's money, too.
+
+## Official sources
+
+- [FTC (US): AI in family emergency scams](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
+- [FTC (US): tech support scams](https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams)
+- [FTC (US): romance scams](https://consumer.ftc.gov/articles/what-know-about-romance-scams)
+- [FTC (US): how to recognise phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)
+- [Report Fraud (UK): report cyber crime and fraud](https://www.reportfraud.police.uk/)

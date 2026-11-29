@@ -86,3 +86,7 @@ Some things are not worth a second's risk.
 - Your own experience in the kitchen beats the machine's confidence. Trust it.
 
 If you'd like to see where else this kind of help fits into ordinary life, [ten everyday things AI can genuinely help you with](/guides/everyday-uses/) covers the rest — and if you're still unsure what these tools actually are, start with [what AI actually is](/guides/what-is-ai/).
+
+## Official sources
+
+- [FoodSafety.gov (US): four steps to food safety](https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety)

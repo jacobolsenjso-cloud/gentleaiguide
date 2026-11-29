@@ -60,3 +60,8 @@ AI is kind, patient and endlessly available, and at 2 a.m. that feels like care.
 ## The short version
 
 AI explains; the doctor examines. Use AI to understand and prepare, use the doctor to diagnose and decide, and never let a chatbot talk you out of a phone call you were worried enough to consider.
+
+## Official sources
+
+- [World Health Organization: guidance on AI in health](https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models)
+- [National Institute on Aging (US): how to prepare for a doctor's appointment](https://www.nia.nih.gov/health/medical-care-and-appointments/how-prepare-doctors-appointment)

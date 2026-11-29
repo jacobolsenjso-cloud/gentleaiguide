@@ -84,3 +84,8 @@ Voice cloning is one of several ways scammers use AI. Our guide to [AI scams aim
 - A voice that sounds right proves nothing any more.
 - Agree a family safe word, and keep it private.
 - Tell someone, whether you were fooled or just nearly fooled.
+
+## Official sources
+
+- [FTC (US): AI in family emergency scams](https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes)
+- [Report Fraud (UK): report cyber crime and fraud](https://www.reportfraud.police.uk/)

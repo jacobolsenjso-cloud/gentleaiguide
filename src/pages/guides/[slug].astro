@@ -60,6 +60,7 @@ const breadcrumbSchema = {
     {guide.data.figure === 'scene'
       ? guide.data.image && <img class="article-image" src={guide.data.image} alt="" width="1024" height="640" loading="eager" />
       : spot && <div class="article-fig"><Blob index={guide.data.order} /><img src={spot} alt="" width="800" height="800" loading="eager" /></div>}
+    {guide.data.image && <p class="image-note">AI-generated illustration</p>}
     <div class="prose"><Content /></div>
   </article>
   <section class="wrap read-next" aria-label="Read next">
