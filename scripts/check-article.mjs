@@ -7,7 +7,7 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { erMaerket } from './watermark.mjs';
+import { harGammeltMaerke } from './signature.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = resolve(root, 'src/content/guides');
@@ -33,7 +33,7 @@ for (const f of filer) {
   if (!kilder.length) p.push('mangler "## Official sources" med mindst ét https-link');
   for (const m of krop.matchAll(/\]\(\/guides\/([a-z0-9-]+)\/?(?:#[^)]*)?\)/g)) if (!alle.has(m[1])) p.push(`internt link til ukendt artikel: ${m[1]}`);
   const png = resolve(root, `public${felt('image')}`);
-  if (existsSync(png) && !(await erMaerket(readFileSync(png)))) p.push('billedet mangler vandmærke (node scripts/watermark.mjs)');
+  if (existsSync(png) && (await harGammeltMaerke(readFileSync(png))) && slug) p.push('billedet har det gamle indbrændte mærke - tegn det om');
   if (slug) {
     if (kilder.length < 2) p.push('en ny artikel skal have mindst 2 officielle kilder');
     if (felt('summary').length > 155) p.push(`summary er ${felt('summary').length} tegn (højst 155)`);
