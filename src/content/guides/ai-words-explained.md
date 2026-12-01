@@ -21,7 +21,7 @@ Read this once. Then, when your grandson says "I just prompted the model," you'l
 
 **AI (artificial intelligence).** A broad label for computer programs that can do things we used to think needed a human — writing, answering questions, recognising a face in a photo. When people say "AI" today, they almost always mean the next word.
 
-**Chatbot.** A program you talk to by typing (or speaking), and it types back. ChatGPT, Gemini and Copilot are all chatbots. The "chat" part is the point: it's a conversation, not a search box.
+**Chatbot.** A program you talk to by typing (or speaking), and it types back. ChatGPT, Gemini and Copilot are all chatbots. The "chat" part is the point: it's a conversation, not a search box. A newer relative, the [AI agent](/guides/what-is-an-ai-agent/), goes a step further and carries out tasks for you.
 
 **Prompt.** Whatever you type to the chatbot. "Write a birthday card for my sister" is a prompt. So is "What's the capital of Peru?" Nothing more mysterious than that. People who say "prompting" just mean "asking well."
 
