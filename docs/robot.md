@@ -205,8 +205,9 @@ hænder** (29/11: 7 billeder måtte laves om på grund af hænder, et Apple-logo
 voksede sammen). Højst tre ting i motivet. Stilen "objects" er nu standard
 (en telefon med et rødt kryds, et brev med en lup, en kop te ved en tablet).
 Skriv POSITIVT hvad der skal være, og slut med "objects only, plain screens" — "no people"
-alene ignoreres af billed-AI'en. Vandmærket ("AI-generated" og GentleAIGuide.com) lægges
-automatisk på af `scripts/illustrate.mjs`; skriv det aldrig i motivet.
+alene ignoreres af billed-AI'en. Motivet må gerne have luft nederst til
+højre. Signaturen ("AI-generated" og GentleAIGuide.com) lægges automatisk på, når sitet
+bygges (`scripts/signature.mjs`); skriv den aldrig i motivet.
 
 **Selve billedet tegnes af GitHub, ikke af dig.** Når grenen pushes (trin 6),
 kører GitHub Actions-jobbet "Illustrate" (`.github/workflows/illustrate.yml`):
@@ -247,8 +248,8 @@ kommet fra GitHub-jobbet, åbn PNG-filen med Read-værktøjet og SE på den.
 Billed-AI'en sætter ofte vrøvle-tekst ind ("SELAI VIDEO" stod på en skærm i
 den første kørsel 9/9, og Jacob så det før robotten gjorde). Er der bogstaver,
 tal, ord, et logo eller noget der ligner skrift — hvor som helst i billedet —
-slet filen, commit, push, og lad jobbet tegne igen. (Vandmærket "AI-generated" og
-"GentleAIGuide.com" SKAL være der og tæller ikke som fejl.)
+slet filen, commit, push, og lad jobbet tegne igen. (PNG-filen på
+grenen skal være helt UDEN tekst. Signaturen ses først på preview-siden, og der er den rigtig.)
 
 Tjek også hver af disse, og tegn om ved ét nej:
 - Ingen hænder, fingre, ansigter eller dele af personer.

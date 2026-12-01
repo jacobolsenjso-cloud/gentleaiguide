@@ -8,7 +8,7 @@ order: 35
 published: 2026-11-30
 updated: 2026-11-30
 image: "/images/articles/35-what-is-an-ai-agent.png"
-imageAlt: "An open laptop showing a simple checklist, with a small bell and a cup of tea beside it"
+imageAlt: "An open laptop showing a checklist, with a mug of tea beside it on a small table"
 label: "Basics"
 figure: "scene"
 targetQuestion: "what is ai agent"

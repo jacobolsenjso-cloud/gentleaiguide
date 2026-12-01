@@ -5,17 +5,26 @@ import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { signerScene, signerSpot, harGammeltMaerke } from './scripts/signature.mjs';
 
-// WebP-udgave af hvert artikelbillede, lavet EFTER byg i dist - så et billede aldrig kan mangle, og robotten kun
-// skal lægge PNG'en. Fejler ét billede, stopper bygget (siden må ikke gå live med tomme billeder).
+// Signatur (scripts/signature.mjs) og WebP-udgave af hvert billede, lavet EFTER byg i dist - så originalerne i public/
+// forbliver rene, et billede aldrig kan mangle, og robotten kun skal lægge den rene PNG. Fejler ét billede, stopper bygget (siden må ikke gå live med tomme billeder).
 const webpBilleder = {
   name: 'webp-billeder',
   hooks: {
     'astro:build:done': async ({ dir, logger }) => {
-      const mappe = fileURLToPath(new URL('./images/articles/', dir));
-      const filer = readdirSync(mappe).filter((f) => f.endsWith('.png'));
-      for (const f of filer) writeFileSync(mappe + f.replace(/\.png$/, '.webp'), await sharp(mappe + f).keepXmp().webp({ quality: 84 }).toBuffer());
-      logger.info(`${filer.length} billeder lavet som WebP`);
+      let antal = 0, gamle = 0;
+      for (const navn of ['articles', 'spots']) {
+        const mappe = fileURLToPath(new URL(`./images/${navn}/`, dir));
+        for (const f of readdirSync(mappe).filter((x) => x.endsWith('.png'))) {
+          const buf = readFileSync(mappe + f);
+          if (await harGammeltMaerke(buf)) gamle++;
+          else writeFileSync(mappe + f, await (navn === 'spots' || f.endsWith('-spot.png') ? signerSpot : signerScene)(buf));
+          if (navn === 'articles') writeFileSync(mappe + f.replace(/\.png$/, '.webp'), await sharp(mappe + f).keepXmp().webp({ quality: 86 }).toBuffer());
+          antal++;
+        }
+      }
+      logger.info(`${antal} billeder klar, heraf ${gamle} med det gamle mærke`);
     },
   },
 };
