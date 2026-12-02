@@ -206,8 +206,9 @@ voksede sammen). Højst tre ting i motivet. Stilen "objects" er nu standard
 (en telefon med et rødt kryds, et brev med en lup, en kop te ved en tablet).
 Skriv POSITIVT hvad der skal være, og slut med "objects only, plain screens" — "no people"
 alene ignoreres af billed-AI'en. Motivet må gerne have luft nederst til
-højre. Signaturen ("AI-generated" og GentleAIGuide.com) lægges automatisk på, når sitet
-bygges (`scripts/signature.mjs`); skriv den aldrig i motivet.
+højre og øverst til venstre. Signaturen er to ens mærker (Jacob godkendte dem 2/12-2026):
+"GentleAIGuide.com" nederst til højre og "AI-generated" øverst til venstre. De lægges
+automatisk på, når sitet bygges (`scripts/signature.mjs`); skriv dem aldrig i motivet.
 
 **Selve billedet tegnes af GitHub, ikke af dig.** Når grenen pushes (trin 6),
 kører GitHub Actions-jobbet "Illustrate" (`.github/workflows/illustrate.yml`):
