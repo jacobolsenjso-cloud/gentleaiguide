@@ -77,7 +77,7 @@ export async function signerSpot(buf) {
   const { width: w, height: h } = await sharp(buf).metadata();
   const px = Math.max(17, Math.min(30, w * 0.034)), logo = px * 1.3, ai = px * 0.78;
   const bredde = logo + px * 0.4 + FORM.navn.w * px / 100 + px * 0.7 + FORM.ai.w * ai / 100, strimmel = Math.round(px * 2.6);
-  const x = (w - bredde) / 2, y = h + px * 1.75, f = '#4a4f4c';
+  const x = w - bredde - px * 0.6, y = h + px * 1.75, f = '#4a4f4c'; // altid nederst til højre (Jacob 1/12-2026)
   const svg = `<svg width="${w}" height="${h + strimmel}" xmlns="http://www.w3.org/2000/svg"><g opacity="0.85">${spire(x, y - px * 1.05, logo, f)}${tekst('navn', x + logo + px * 0.4, y, px, f)}${tekst('ai', x + logo + px * 1.1 + FORM.navn.w * px / 100, y, ai, f)}</g></svg>`;
   const stor = await sharp(buf).ensureAlpha().extend({ bottom: strimmel, background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
   return sharp(stor).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ palette: true, quality: 94, effort: 7 }).toBuffer();
