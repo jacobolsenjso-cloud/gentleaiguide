@@ -19,7 +19,8 @@ const XMP = '<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.
 
 const tekst = (n, x, y, px, c) => `<path transform="translate(${x} ${y}) scale(${px / 100})" d="${FORM[n].d}" fill="${c}"/>`;
 const spire = (x, y, px, c) => `<g transform="translate(${x} ${y}) scale(${px / 22})"><path transform="translate(-5 -6)" d="${SPIRE}" fill="${c}"/></g>`;
-const PX = 20, LOGO = 26, BREDDE = Math.ceil(LOGO + 8 + FORM.navn.w * PX / 100), HOEJDE = 40, KANT = 36, BUND = 32;
+const PX = 20, LOGO = 26, BREDDE = Math.ceil(LOGO + 8 + FORM.navn.w * PX / 100), HOEJDE = 28, KANT = 36, BUND = 32;
+const AIPX = 13, AIB = Math.ceil(FORM.ai.w * AIPX / 100); // det diskrete "AI-generated" øverst til venstre
 
 export async function harGammeltMaerke(buf) {
   const m = await sharp(buf).metadata();
@@ -58,7 +59,8 @@ export async function signerScene(buf) {
           const zw = Math.round((BREDDE + 20) / k), zh = Math.round((HOEJDE + 18) / k);
           const x = hj === 'h' ? w - Math.round(KANT / k) - zw : Math.round((KANT - 12) / k), y = top + h - Math.round(BUND / k) - zh + 2;
           const zo = zone(raw, w, Math.max(0, x), Math.max(0, y), zw, Math.min(zh, p - y));
-          const point = zo.uro + (1 - z) * 70 + tab / ialt * 190 + oeverst * 60 + (hj === 'v' ? 4 : 0) + (zo.lys < 90 ? 8 : 0);
+          const zv = zone(raw, w, Math.round((KANT - 12) / k), top + 2, Math.round((AIB + 24) / k), Math.round(36 / k)); // "AI-generated" øverst til venstre
+          const point = zo.uro + zv.uro * 0.5 + (1 - z) * 70 + tab / ialt * 190 + oeverst * 60 + (hj === 'v' ? 4 : 0) + (zo.lys < 90 ? 8 : 0);
           if (!bedst || point < bedst.point) bedst = { point, z, del, top: top * k, hj, zo };
         }
       }
@@ -67,19 +69,24 @@ export async function signerScene(buf) {
   const p = Math.round(W * bedst.z), venstre = Math.round((W - p) * bedst.del), top = Math.min(bedst.top, p - H);
   const bred = await (await udvid(ren, p, venstre, W)).png().toBuffer();
   const f = bedst.zo.lys > 100 ? `rgb(${bedst.zo.m.map((v) => Math.round(v * 0.3)).join(',')})` : '#ffffff';
-  const x = bedst.hj === 'h' ? W - KANT - BREDDE : KANT, y = H - BUND - HOEJDE;
-  const svg = `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg"><g opacity="0.82">${spire(x, y + 2, LOGO, f)}${tekst('navn', x + LOGO + 8, y + 18, PX, f)}${tekst('ai', x + LOGO + 9, y + 36, 14, f)}</g></svg>`;
-  return sharp(await sharp(bred).extract({ left: 0, top, width: W, height: H }).png().toBuffer()).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ palette: true, quality: 94, effort: 7 }).toBuffer();
+  // Vandmærket (spire + navn) nederst til højre; et diskret "AI-generated" øverst til venstre (Jacob 2/12-2026).
+  const x = W - KANT - BREDDE, y = H - BUND - 22;
+  const udsnit = await sharp(bred).extract({ left: 0, top, width: W, height: H }).png().toBuffer();
+  const vr = await sharp(udsnit).extract({ left: 0, top: 0, width: AIB + 48, height: 48 }).removeAlpha().raw().toBuffer();
+  const vz = zone(vr, AIB + 48, 0, 0, AIB + 48, 48), fv = vz.lys > 100 ? `rgb(${vz.m.map((v) => Math.round(v * 0.3)).join(',')})` : '#ffffff';
+  const svg = `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg"><g opacity="0.82">${spire(x, y, LOGO, f)}${tekst('navn', x + LOGO + 8, y + 16, PX, f)}</g><g opacity="0.6">${tekst('ai', KANT - 12, 22 + AIPX, AIPX, fv)}</g></svg>`;
+  return sharp(udsnit).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ palette: true, quality: 94, effort: 7 }).toBuffer();
 }
 
-// Fri figur (gennemsigtig): samme signatur på én linje i en smal strimmel under figuren.
+// Fri figur (gennemsigtig): vandmærket i en smal strimmel under figuren, nederst til højre,
+// og et diskret "AI-generated" i en smal strimmel over figuren, øverst til venstre (Jacob 2/12-2026).
 export async function signerSpot(buf) {
   const { width: w, height: h } = await sharp(buf).metadata();
-  const px = Math.max(17, Math.min(30, w * 0.034)), logo = px * 1.3, ai = px * 0.78;
-  const bredde = logo + px * 0.4 + FORM.navn.w * px / 100 + px * 0.7 + FORM.ai.w * ai / 100, strimmel = Math.round(px * 2.6);
-  const x = w - bredde - px * 0.6, y = h + px * 1.75, f = '#4a4f4c'; // altid nederst til højre (Jacob 1/12-2026)
-  const svg = `<svg width="${w}" height="${h + strimmel}" xmlns="http://www.w3.org/2000/svg"><g opacity="0.85">${spire(x, y - px * 1.05, logo, f)}${tekst('navn', x + logo + px * 0.4, y, px, f)}${tekst('ai', x + logo + px * 1.1 + FORM.navn.w * px / 100, y, ai, f)}</g></svg>`;
-  const stor = await sharp(buf).ensureAlpha().extend({ bottom: strimmel, background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+  const px = Math.max(17, Math.min(30, w * 0.034)), logo = px * 1.3, ai = px * 0.72;
+  const bredde = logo + px * 0.4 + FORM.navn.w * px / 100, strimmel = Math.round(px * 2.6), oppe = Math.round(ai * 2);
+  const x = w - bredde - px * 0.6, y = oppe + h + px * 1.75, f = '#4a4f4c';
+  const svg = `<svg width="${w}" height="${oppe + h + strimmel}" xmlns="http://www.w3.org/2000/svg"><g opacity="0.85">${spire(x, y - px * 1.05, logo, f)}${tekst('navn', x + logo + px * 0.4, y, px, f)}</g><g opacity="0.6">${tekst('ai', px * 0.6, ai * 1.4, ai, f)}</g></svg>`;
+  const stor = await sharp(buf).ensureAlpha().extend({ top: oppe, bottom: strimmel, background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
   return sharp(stor).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ palette: true, quality: 94, effort: 7 }).toBuffer();
 }
 
