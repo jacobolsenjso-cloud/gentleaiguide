@@ -21,24 +21,36 @@ const tekst = (n, x, y, px, c) => `<path transform="translate(${x} ${y}) scale($
 const spire = (x, y, px, c) => `<g transform="translate(${x} ${y}) scale(${px / 22})"><path transform="translate(-5 -6)" d="${SPIRE}" fill="${c}"/></g>`;
 const GNIST = 'M12 0C12.9 6.6 17.4 11.1 24 12 17.4 12.9 12.9 17.4 12 24 11.1 17.4 6.6 12.9 0 12 6.6 11.1 11.1 6.6 12 0Z';
 
-// To ens mærker i sitets egne farver (Jacob 2/12-2026): en lys "pille" med tynd kant og blød skygge.
-//   maerke: spire + "GentleAIGuide.com", nederst til højre
-//   ai:     gnist + "AI-generated", øverst til venstre
-// Mål i px ved skala 1 (scene-billedet er 1024x640).
+// Mærkerne (Jacob 3/12-2026: "for småt, ser ikke professionelt ud" - lav dem som på techfeedwatch.com):
+//   ai:     mørk pille med fed, hvid "AI-generated" og en ravgul gnist, øverst til venstre (3,4 % af billedhøjden)
+//   maerke: spire + fed "GentleAIGuide.com" uden pille, nederst til højre (3 % af højden), mørk skrift med lys glorie,
+//           så den kan læses på sitets lyse billeder (techfeedwatch har hvid skrift med mørk skygge på mørke billeder)
+// Mål i px ved skala 1 (scene-billedet er 1024x640). Fed skrift: Poppins-formerne får en streg i samme farve.
 const MAAL = {
-  maerke: { h: 34, pad: 13, ikon: 18, mellem: 7, px: 15, form: 'navn' },
-  ai: { h: 28, pad: 11, ikon: 12, mellem: 6, px: 12.5, form: 'ai' },
+  ai: { fs: 22, h: 37, pad: 13, ikon: 14, mellem: 7, form: 'ai' },
+  maerke: { fs: 19, ikon: 25, mellem: 7, form: 'navn' },
 };
-const maal = (k, s = 1) => { const m = MAAL[k]; return { w: Math.ceil((m.pad * 2 + m.ikon + m.mellem + FORM[m.form].w * m.px / 100) * s), h: Math.ceil(m.h * s) }; };
-const SKYGGE = '<defs><filter id="sk" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dy="1.5" result="b"/><feFlood flood-color="#1f2a28" flood-opacity="0.18"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
+const tekstB = (k, s = 1) => FORM[MAAL[k].form].w * MAAL[k].fs * s / 100;
+const maal = (k, s = 1) => {
+  const m = MAAL[k];
+  if (k === 'ai') return { w: Math.ceil(m.pad * 2 * s + (m.ikon + m.mellem) * s + tekstB(k, s)), h: Math.ceil(m.h * s) };
+  return { w: Math.ceil((m.ikon + m.mellem) * s + tekstB(k, s)), h: Math.ceil(m.ikon * s) };
+};
+const fed = (n, x, y, px, c, ekstra = '') => `<path transform="translate(${x} ${y}) scale(${px / 100})" d="${FORM[n].d}" fill="${c}" stroke="${c}" stroke-width="${(3.2).toFixed(1)}" stroke-linejoin="round" ${ekstra}/>`;
+const SKYGGE = '<defs><filter id="sk" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.5"/><feOffset dy="1.5" result="b"/><feFlood flood-color="#000" flood-opacity="0.22"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+  + '<filter id="glo" x="-10%" y="-60%" width="120%" height="220%"><feMorphology in="SourceAlpha" operator="dilate" radius="2.2" result="d"/><feGaussianBlur in="d" stdDeviation="2.2" result="b"/><feFlood flood-color="#fffdf8" flood-opacity="0.92"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
 function pille(k, x, y, s = 1) {
-  const m = MAAL[k], { w, h } = maal(k, s), r = h / 2, ix = x + m.pad * s, iy = y + (h - m.ikon * s) / 2;
-  const ikon = k === 'maerke'
-    ? spire(ix, iy, m.ikon * s, '#0f766e')
-    : `<path transform="translate(${ix} ${iy}) scale(${m.ikon * s / 24})" d="${GNIST}" fill="#b45309"/>`;
-  return `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="#fbf7ef" fill-opacity="0.94" stroke="#e3dccd" stroke-width="${s}" filter="url(#sk)"/>${ikon}${tekst(m.form, ix + (m.ikon + m.mellem) * s, y + h / 2 + m.px * s * 0.36, m.px * s, '#2b2b2b')}</g>`;
+  const m = MAAL[k], { w, h } = maal(k, s);
+  if (k === 'ai') {
+    const ix = x + m.pad * s, iy = y + (h - m.ikon * s) / 2, fs = m.fs * s;
+    return `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="#2b2b2b" fill-opacity="0.82" filter="url(#sk)"/>`
+      + `<path transform="translate(${ix} ${iy}) scale(${m.ikon * s / 24})" d="${GNIST}" fill="#fbbf24"/>`
+      + fed('ai', ix + (m.ikon + m.mellem) * s, y + h / 2 + fs * 0.36, fs, '#ffffff') + '</g>';
+  }
+  const fs = m.fs * s, ix = x, iy = y + (h - m.ikon * s) / 2;
+  return `<g filter="url(#glo)">${spire(ix, iy, m.ikon * s, '#0f766e')}${fed('navn', ix + (m.ikon + m.mellem) * s, y + h / 2 + fs * 0.36, fs, '#1f2a28')}</g>`;
 }
-const KANT = 20; // afstand til billedets kant
+const KANT = 22; // afstand til billedets kant
 const MW = maal('maerke').w, MH = maal('maerke').h, AW = maal('ai').w, AH = maal('ai').h;
 
 export async function harGammeltMaerke(buf) {
