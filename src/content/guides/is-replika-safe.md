@@ -8,7 +8,7 @@ order: 36
 published: 2026-12-03
 updated: 2026-12-03
 image: "/images/articles/36-is-replika-safe.png"
-imageAlt: ""
+imageAlt: "A tablet with a blank screen on a folded blanket, with a yellow padlock resting against it"
 label: "Staying safe"
 figure: "scene"
 targetQuestion: "is replika ai safe"
