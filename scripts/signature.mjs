@@ -22,12 +22,13 @@ const spire = (x, y, px, c) => `<g transform="translate(${x} ${y}) scale(${px / 
 const GNIST = 'M12 0C12.9 6.6 17.4 11.1 24 12 17.4 12.9 12.9 17.4 12 24 11.1 17.4 6.6 12.9 0 12 6.6 11.1 11.1 6.6 12 0Z';
 
 // Mærkerne (Jacob 3/12-2026: "for småt, ser ikke professionelt ud" - lav dem som på techfeedwatch.com):
-//   ai:     mørk pille med fed, hvid "AI-generated" og en ravgul gnist, øverst til venstre (3,4 % af billedhøjden)
+//   ai:     ravgul gnist + "AI-generated" uden pille, øverst til venstre (17 px, mørkegrå, samme lyse glorie som navnet).
+//           Et trin mindre og lysere end navnet, så navnet står stærkest (Jacob valgte det 3/12-2026)
 //   maerke: spire + fed "GentleAIGuide.com" uden pille, nederst til højre (3 % af højden), mørk skrift med lys glorie,
 //           så den kan læses på sitets lyse billeder (techfeedwatch har hvid skrift med mørk skygge på mørke billeder)
 // Mål i px ved skala 1 (scene-billedet er 1024x640). Fed skrift: Poppins-formerne får en streg i samme farve.
 const MAAL = {
-  ai: { fs: 22, h: 37, pad: 13, ikon: 14, mellem: 7, form: 'ai' },
+  ai: { fs: 17, h: 28, pad: 0, ikon: 11, mellem: 6, form: 'ai' },
   maerke: { fs: 19, ikon: 25, mellem: 7, form: 'navn' },
 };
 const tekstB = (k, s = 1) => FORM[MAAL[k].form].w * MAAL[k].fs * s / 100;
@@ -43,9 +44,9 @@ function pille(k, x, y, s = 1) {
   const m = MAAL[k], { w, h } = maal(k, s);
   if (k === 'ai') {
     const ix = x + m.pad * s, iy = y + (h - m.ikon * s) / 2, fs = m.fs * s;
-    return `<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h / 2}" fill="#2b2b2b" fill-opacity="0.82" filter="url(#sk)"/>`
-      + `<path transform="translate(${ix} ${iy}) scale(${m.ikon * s / 24})" d="${GNIST}" fill="#fbbf24"/>`
-      + fed('ai', ix + (m.ikon + m.mellem) * s, y + h / 2 + fs * 0.36, fs, '#ffffff') + '</g>';
+    return `<g filter="url(#glo)">`
+      + `<path transform="translate(${ix} ${iy}) scale(${m.ikon * s / 24})" d="${GNIST}" fill="#b45309"/>`
+      + fed('ai', ix + (m.ikon + m.mellem) * s, y + h / 2 + fs * 0.36, fs, '#4a5452') + '</g>';
   }
   const fs = m.fs * s, ix = x, iy = y + (h - m.ikon * s) / 2;
   return `<g filter="url(#glo)">${spire(ix, iy, m.ikon * s, '#0f766e')}${fed('navn', ix + (m.ikon + m.mellem) * s, y + h / 2 + fs * 0.36, fs, '#1f2a28')}</g>`;
