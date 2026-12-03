@@ -27,7 +27,8 @@ future versions of the AI.
 
 So the honest summary is: **a chatbot conversation is roughly as private as an
 email to a company** — not a diary, not a locked drawer, but not a public
-noticeboard either.
+noticeboard either. Apps that chat like a friend need extra care, because people tend to
+share more with them; [is Replika AI safe?](/guides/is-replika-safe/) looks at one example.
 
 ## The one rule that covers almost everything
 
