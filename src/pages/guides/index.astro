@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import { CATEGORIES, isPublished } from '../../site';
 const all = (await getCollection('guides', isPublished)).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base title="All articles — The Gentle AI Guide" description="Every article on The Gentle AI Guide, section by section.">
+<Base title="All articles — The Gentle AI Guide" description="Every article on The Gentle AI Guide, section by section: plain-English help with AI basics, everyday uses, staying safe and the tools.">
   <div class="wrap page-top">
     <h1>All articles</h1>
     <p>{all.length} articles, section by section. New to AI? Start with <a href="/guides/what-is-ai/">What is AI, actually?</a></p>

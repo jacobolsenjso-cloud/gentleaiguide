@@ -19,8 +19,8 @@ const isScene = article.data.figure === 'scene';
 {size === 'row' ? (
   <a class="row" href={href}>
     {isScene
-      ? <img class="row-scene" src={billede} alt="" width="200" height="200" loading="lazy" />
-      : spot && <span class="row-fig"><Blob index={idx} /><img src={spot} alt="" width="200" height="200" loading="lazy" /></span>}
+      ? <img class="row-scene" src={billede} alt="" width="1024" height="640" loading="lazy" />
+      : spot && <span class="row-fig"><Blob index={idx} /><img src={spot} alt="" width="1024" height="640" loading="lazy" /></span>}
     <span class="row-text">
       {cat && <span class="kicker">{cat.name}</span>}
       <span class="row-title">{article.data.title}</span>
@@ -31,8 +31,8 @@ const isScene = article.data.figure === 'scene';
   <article class={`card card--${size}`}>
     <a class={`card-img${isScene ? ' card-img--scene' : ''}`} href={href} tabindex="-1" aria-hidden="true">
       {isScene
-        ? <img src={billede} alt="" width="1024" height="1024" loading={size === 'big' ? 'eager' : 'lazy'} />
-        : <><Blob index={idx} />{spot && <img src={spot} alt="" width="800" height="800" loading={size === 'big' ? 'eager' : 'lazy'} />}</>}
+        ? <img src={billede} alt="" width="1024" height="640" loading={size === 'big' ? 'eager' : 'lazy'} />
+        : <><Blob index={idx} />{spot && <img src={spot} alt="" width="1024" height="640" loading={size === 'big' ? 'eager' : 'lazy'} />}</>}
     </a>
     <div class="card-body">
       {cat && <a class="kicker" href={`/category/${cat.slug}/`}>{cat.name}</a>}

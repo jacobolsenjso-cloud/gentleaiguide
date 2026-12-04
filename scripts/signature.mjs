@@ -73,11 +73,13 @@ function zone(raw, w, x, y, zw, zh) {
 const udvid = (buf, p, venstre, w) => sharp(buf).resize(p, p).toBuffer().then((b) => sharp(b).extend({ left: venstre, right: w - p - venstre, extendWith: 'copy' }).removeAlpha());
 
 // Scene: 1024x640 (det udsnit, siden viser). Søgningen kører i 1/4 størrelse, så bygget er hurtigt.
-export async function signerScene(buf) {
+// Samme funktion laver delingsbilledet i 1200x630 (W, H); mærkerne skaleres med bredden, så de ser ens ud.
+export async function signerScene(buf, W = 1024, H = 640) {
+  const s = W / 1024, KANT = Math.round(22 * s), { w: MW, h: MH } = maal('maerke', s), { w: AW, h: AH } = maal('ai', s);
   const ren = await sharp(buf).resize(1024, 1024).flatten({ background: '#ffffff' }).png().toBuffer();
   const sm = 128, g = await sharp(ren).resize(sm, sm).removeAlpha().raw().toBuffer(), bg = [g[0], g[1], g[2]];
   const raekke = Array.from({ length: sm }, (_, y) => { let n = 0; for (let x = 0; x < sm; x++) { const o = (y * sm + x) * 3; if (Math.abs(g[o] - bg[0]) + Math.abs(g[o + 1] - bg[1]) + Math.abs(g[o + 2] - bg[2]) > 45) n++; } return n; });
-  const ialt = raekke.reduce((a, v) => a + v, 0) || 1, k = 4, w = W / k, h = H / k;
+  const ialt = raekke.reduce((a, v) => a + v, 0) || 1, k = 4, w = Math.round(W / k), h = Math.round(H / k);
   let bedst = null;
   for (const z of [1, 0.94, 0.88, 0.82, 0.76]) {
     const p = Math.round(w * z);
@@ -102,8 +104,52 @@ export async function signerScene(buf) {
   const bred = await (await udvid(ren, p, venstre, W)).png().toBuffer();
   // Mærket nederst til højre, "AI-generated" øverst til venstre (Jacob 2/12-2026).
   const udsnit = await sharp(bred).extract({ left: 0, top, width: W, height: H }).png().toBuffer();
-  const svg = `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">${SKYGGE}${pille('maerke', W - KANT - MW, H - KANT - MH)}${pille('ai', KANT, KANT)}</svg>`;
+  const svg = `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">${SKYGGE}${pille('maerke', W - KANT - MW, H - KANT - MH, s)}${pille('ai', KANT, KANT, s)}</svg>`;
   return sharp(udsnit).composite([{ input: Buffer.from(svg) }]).withXmp(XMP).png({ quality: 95, effort: 7 }).toBuffer();
+}
+
+// Robotten leverer nogle gange figuren på hvid baggrund i stedet for gennemsigtig (sket 3/12-2026).
+// Er det meste af kanten hvid og uigennemsigtig, fjernes den hvide flade, der hænger sammen med kanten
+// (flood fill), så klatten bag figuren ses. Hvidt INDE i figuren (tænder, papir) røres ikke.
+export async function fjernHvidBaggrund(buf) {
+  const { data, info } = await sharp(buf).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  const { width: w, height: h } = info, hvid = (i) => data[i] > 238 && data[i + 1] > 238 && data[i + 2] > 238 && data[i + 3] > 245;
+  const kant = [];
+  for (let x = 0; x < w; x++) kant.push(x, (h - 1) * w + x);
+  for (let y = 0; y < h; y++) kant.push(y * w, y * w + w - 1);
+  // mindst halvdelen af kanten hvid (en figur kan godt gå ud i et hjørne, fx ærmer forneden)
+  if (kant.filter((p) => hvid(p * 4)).length < kant.length * 0.5) return buf;
+  const vaek = new Uint8Array(w * h), stak = [...kant];
+  while (stak.length) {
+    const p = stak.pop();
+    if (vaek[p] || !hvid(p * 4)) continue;
+    vaek[p] = 1; const x = p % w;
+    if (x > 0) stak.push(p - 1); if (x < w - 1) stak.push(p + 1); if (p >= w) stak.push(p - w); if (p < w * (h - 1)) stak.push(p + w);
+  }
+  for (let p = 0; p < w * h; p++) {
+    if (vaek[p]) { data[p * 4 + 3] = 0; continue; }
+    // blød kant: lyse pixels lige op ad den fjernede flade bliver halvt gennemsigtige
+    const x = p % w, nabo = (x > 0 && vaek[p - 1]) || (x < w - 1 && vaek[p + 1]) || (p >= w && vaek[p - w]) || (p < w * (h - 1) && vaek[p + w]);
+    if (nabo && data[p * 4] > 215 && data[p * 4 + 1] > 215 && data[p * 4 + 2] > 215) data[p * 4 + 3] = 110;
+  }
+  return sharp(data, { raw: { width: w, height: h, channels: 4 } }).png().toBuffer();
+}
+
+// Fri figur i ramme (Jacob 4/12-2026): figuren lægges midt i et billede med SAMME form som rammen på siden
+// (16:10, som scenerne), så "AI-generated" sidder i rammens øverste venstre hjørne og mærket i nederste
+// højre - præcis som på scenebillederne. Gennemsigtig på siden (klatten bag figuren ses), creme ved deling.
+export async function signerFigur(buf, W = 1024, H = 640, baggrund = null) {
+  const s = W / 1024, KANT = Math.round(22 * s), m = maal('maerke', s), a = maal('ai', s);
+  const fri = { x: Math.round(165 * s), top: KANT + a.h + Math.round(8 * s), bund: KANT + m.h + Math.round(8 * s) };
+  const bw = W - 2 * fri.x, bh = H - fri.top - fri.bund;
+  const figur = await sharp(await fjernHvidBaggrund(buf)).trim({ threshold: 1 }).resize(bw, bh, { fit: 'inside' }).png().toBuffer();
+  const { width: fw, height: fh } = await sharp(figur).metadata();
+  const svg = `<svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">${SKYGGE}${pille('ai', KANT, KANT, s)}${pille('maerke', W - KANT - m.w, H - KANT - m.h, s)}</svg>`;
+  const lærred = sharp({ create: { width: W, height: H, channels: 4, background: baggrund ?? { r: 0, g: 0, b: 0, alpha: 0 } } });
+  return lærred.composite([
+    { input: figur, left: Math.round((W - fw) / 2), top: fri.top + Math.round((bh - fh) / 2) },
+    { input: Buffer.from(svg), left: 0, top: 0 },
+  ]).withXmp(XMP).png({ quality: 95, effort: 7 }).toBuffer();
 }
 
 // Fri figur (gennemsigtig): samme to mærker i smalle, gennemsigtige strimler over og under figuren.
@@ -112,6 +158,7 @@ export async function signerScene(buf) {
 // Uden dette blev mærket ca. 40 % mindre end på scenerne (Jacob 4/12-2026).
 const SKAERM_PX = 11.5;
 export async function signerSpot(buf, visH = 369) {
+  buf = await sharp(await fjernHvidBaggrund(buf)).trim({ threshold: 1 }).png().toBuffer();
   const { width: w, height: h } = await sharp(buf).metadata();
   const r = SKAERM_PX / MAAL.maerke.fs, baand = maal('ai', 1).h + maal('maerke', 1).h + 40;
   const sk = Math.max(0.8, Math.min(3, (r * h) / (visH - r * baand))), luft = Math.round(10 * sk);

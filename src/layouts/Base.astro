@@ -9,14 +9,18 @@ import { INDEXABLE, CATEGORIES } from '../site';
 interface Props {
   title: string;
   description: string;
+  // Kilde-PNG'en for det billede, siden VISER (scene eller '-spot'-figur). Delingsbilledet er samme navn + '-share.jpg'.
   image?: string;
+  imageAlt?: string;
+  // 'article' på artikler, ellers 'website'
+  ogType?: 'website' | 'article';
   // true = denne ene side holdes ude af Google (bruges til kladder)
   noindex?: boolean;
   // Ekstra strukturerede data (JSON-LD) fra siden selv, fx Article på artikler.
   // Kan være ét objekt eller en liste. Organization + WebSite sættes altid her.
   schema?: object | object[];
 }
-const { title, description, image, noindex = false, schema } = Astro.props;
+const { title, description, image, imageAlt, ogType = 'website', noindex = false, schema } = Astro.props;
 
 // Strukturerede data: fortæller Google hvem der udgiver sitet, og hvad siden er.
 // Uden dem viser Googles rich-results-test "intet fundet". Organization bruges
@@ -41,7 +45,11 @@ const WEBSITE = {
 const graph = [ORG, WEBSITE, ...(Array.isArray(schema) ? schema : schema ? [schema] : [])];
 const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL((image ?? '/images/articles/01-what-is-ai.png').replace(/\.png$/, '.webp'), Astro.site);
+// Delingsbillede: 1200x630 JPG med mærkerne i hjørnerne (laves i bygget, astro.config.mjs). Facebook, LinkedIn,
+// X, Threads, Bluesky, WhatsApp, Slack, Discord og Pinterest viser det format ens. JPG fordi ikke alle viser WebP.
+// Sider uden eget billede deler forsidens figur.
+const ogImage = new URL((image ?? '/images/articles/01-what-is-ai-spot.png').replace(/\.png$/, '-share.jpg'), Astro.site);
+const ogAlt = imageAlt || 'The Gentle AI Guide: plain-English help with AI';
 const current = Astro.url.pathname;
 ---
 <!doctype html>
@@ -58,9 +66,21 @@ const current = Astro.url.pathname;
   <link rel="alternate" type="application/rss+xml" title="The Gentle AI Guide" href="/rss.xml" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogType} />
   <meta property="og:url" content={canonical} />
+  <meta property="og:site_name" content="The Gentle AI Guide" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:image" content={ogImage} />
+  <meta property="og:image:secure_url" content={ogImage} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={ogAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content={ogAlt} />
   <script type="application/ld+json" set:html={jsonLd} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -236,8 +256,8 @@ const current = Astro.url.pathname;
     .featured { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; }
     .side-head { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 0 0 0.6rem; padding-bottom: 0.5rem; border-bottom: 3px solid var(--ink); }
     .latest { display: flex; flex-direction: column; }
-    .row { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.9rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); align-items: start; }
-    .row img { width: 5.5rem; height: 5.5rem; object-fit: contain; }
+    .row { display: grid; grid-template-columns: 7rem 1fr; gap: 0.9rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); align-items: start; }
+    .row img { width: 7rem; height: 4.375rem; object-fit: contain; }
     .row-text { display: flex; flex-direction: column; gap: 0.15rem; }
     .row-title { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 1rem; line-height: 1.3; }
     .row:hover .row-title { color: var(--accent); }
@@ -252,13 +272,15 @@ const current = Astro.url.pathname;
     /* Billedfelt: blød klat bag en fri figur — ingen ramme om selve billedet */
     .card-img { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--card); }
     .card-img .blob, .row-fig .blob, .article-fig .blob { position: absolute; inset: 6% 8%; width: 84%; height: 88%; }
-    .card-img img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 5% 10% 2%; filter: drop-shadow(0 6px 10px rgba(43, 43, 43, 0.10)); }
-    .card-img--scene img { object-fit: cover; object-position: center 40%; padding: 0; filter: none; border-bottom: 1px solid var(--line); }
-    .row-scene { width: 5.5rem; height: 5.5rem; object-fit: cover; object-position: center 40%; border-radius: 0.5rem; border: 1px solid var(--line); }
-    .row-fig { position: relative; display: block; width: 5.5rem; height: 5.5rem; }
-    .row-fig img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 6%; border: 0; border-radius: 0; }
-    .article-fig { position: relative; aspect-ratio: 16 / 9; margin: 0 0 1.8rem; }
-    .article-fig img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 3% 12% 1%; filter: drop-shadow(0 10px 16px rgba(43, 43, 43, 0.12)); }
+    /* Alle artikelbilleder er 16:10 (1024x640) med mærkerne i hjørnerne - scene eller figur i ramme (Jacob 4/12-2026).
+       Figurens luft er bygget ind i selve billedet, så her er ingen padding, og billedet fylder rammen helt. */
+    .card-img img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 0; filter: drop-shadow(0 6px 10px rgba(43, 43, 43, 0.10)); }
+    .card-img--scene img { object-fit: cover; object-position: center; padding: 0; filter: none; border-bottom: 1px solid var(--line); }
+    .row-scene { width: 7rem; height: 4.375rem; object-fit: cover; object-position: center; border-radius: 0.5rem; border: 1px solid var(--line); }
+    .row-fig { position: relative; display: block; width: 7rem; height: 4.375rem; }
+    .row-fig img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 0; border: 0; border-radius: 0; }
+    .article-fig { position: relative; aspect-ratio: 16 / 10; margin: 0 0 1.8rem; }
+    .article-fig img { position: relative; width: 100%; height: 100%; object-fit: contain; padding: 0; filter: drop-shadow(0 10px 16px rgba(43, 43, 43, 0.12)); }
     .card-body { padding: 1.1rem 1.25rem 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
     .card h3 a { color: var(--ink); text-decoration: none; }
     .card h3 a:hover { color: var(--accent); text-decoration: underline; }

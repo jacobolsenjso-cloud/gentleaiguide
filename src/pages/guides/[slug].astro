@@ -26,6 +26,8 @@ const others = all.filter((a) => a.id !== guide.id && a.data.category !== guide.
 const efter = [...same.filter((a) => a.data.order > guide.data.order), ...same.filter((a) => a.data.order < guide.data.order)];
 const next = [...efter, ...others].slice(0, 3);
 const spot = guide.data.image ? guide.data.image.replace(/\.png$/, '-spot.png') : null;
+// Det billede, siden viser øverst - også det, der vises ved deling og i Googles data
+const vist = guide.data.figure === 'scene' ? guide.data.image : spot;
 
 // Strukturerede data for artiklen: Article (hvad den er, hvem der står bag,
 // hvornår den er opdateret) + brødkrummer (Home → kategori → artikel).
@@ -39,7 +41,7 @@ const articleSchema = {
   mainEntityOfPage: pageUrl,
   headline: guide.data.title,
   description: guide.data.summary ?? guide.data.description,
-  image: guide.data.image ? [`https://gentleaiguide.com${webp(guide.data.image)}`] : undefined,
+  image: vist ? [`https://gentleaiguide.com${webp(vist)}`, `https://gentleaiguide.com${vist.replace(/\.png$/, '-share.jpg')}`] : undefined,
   datePublished: published.toISOString(),
   dateModified: guide.data.updated.toISOString(),
   author: { '@id': 'https://gentleaiguide.com/#organization' },
@@ -59,7 +61,7 @@ const breadcrumbSchema = {
   ],
 };
 ---
-<Base title={`${guide.data.seoTitle ?? guide.data.title} | Gentle AI Guide`} description={guide.data.summary ?? guide.data.description} image={guide.data.image} noindex={guide.data.draft === true} schema={[articleSchema, breadcrumbSchema]}>
+<Base title={`${guide.data.seoTitle ?? guide.data.title} | Gentle AI Guide`} description={guide.data.summary ?? guide.data.description} image={vist ?? undefined} imageAlt={guide.data.imageAlt} ogType="article" noindex={guide.data.draft === true} schema={[articleSchema, breadcrumbSchema]}>
   {guide.data.draft && <p class="draft-banner">Draft — not yet published. Only people with this link can see it.</p>}
   <article class="article">
     {cat && <a class="kicker" href={`/category/${cat.slug}/`}>{cat.name}</a>}
@@ -68,7 +70,7 @@ const breadcrumbSchema = {
     <p class="meta">{formatDate(published)}{erRettet && ` · Updated ${formatDate(guide.data.updated)}`} · {readingMinutes(guide.body)} min read · Written with AI's help, reviewed by <a href="/about/">Jacob S. Olsen</a></p>
     {guide.data.figure === 'scene'
       ? guide.data.image && <img class="article-image" src={webp(guide.data.image)} alt={guide.data.imageAlt ?? ''} width="1024" height="640" loading="eager" />
-      : spot && <div class="article-fig"><Blob index={guide.data.order} /><img src={webp(spot)} alt={guide.data.imageAlt ?? ''} width="800" height="800" loading="eager" /></div>}
+      : spot && <div class="article-fig"><Blob index={guide.data.order} /><img src={webp(spot)} alt={guide.data.imageAlt ?? ''} width="1024" height="640" loading="eager" /></div>}
     {guide.data.image && <p class="image-note">AI-generated illustration</p>}
     {guide.data.shortAnswer && <p class="short-answer"><strong>In short:</strong> {guide.data.shortAnswer}</p>}
     {toc.length >= 5 && (
