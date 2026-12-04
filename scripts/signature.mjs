@@ -81,7 +81,10 @@ export async function signerScene(buf, W = 1024, H = 640) {
   const raekke = Array.from({ length: sm }, (_, y) => { let n = 0; for (let x = 0; x < sm; x++) { const o = (y * sm + x) * 3; if (Math.abs(g[o] - bg[0]) + Math.abs(g[o + 1] - bg[1]) + Math.abs(g[o + 2] - bg[2]) > 45) n++; } return n; });
   const ialt = raekke.reduce((a, v) => a + v, 0) || 1, k = 4, w = Math.round(W / k), h = Math.round(H / k);
   let bedst = null;
-  for (const z of [1, 0.94, 0.88, 0.82, 0.76]) {
+  // Delingsformatet (1200x630) er lavere end siden, så det må zoome længere ud for ikke at skære motivet af.
+  // Sidebilledet (1024x640) bruger uændret de fem første trin.
+  const trin = H / W < 0.6 ? [1, 0.94, 0.88, 0.82, 0.76, 0.7, 0.64, 0.58] : [1, 0.94, 0.88, 0.82, 0.76];
+  for (const z of trin) {
     const p = Math.round(w * z);
     for (const del of z === 1 ? [0] : [0, 0.5, 1]) {
       const venstre = Math.round((w - p) * del), raw = await (await udvid(ren, p, venstre, w)).raw().toBuffer();
@@ -94,7 +97,7 @@ export async function signerScene(buf, W = 1024, H = 640) {
           const x = w - Math.round(KANT / k) - zw, y = top + h - Math.round(KANT / k) - zh;
           const zo = zone(raw, w, Math.max(0, x), Math.max(0, y), zw, Math.min(zh, p - y));
           const zv = zone(raw, w, Math.round(KANT / k), top + Math.round(KANT / k), Math.round((AW + 8) / k), Math.round((AH + 8) / k)); // "AI-generated" øverst til venstre
-          const point = zo.uro + zv.uro * 0.5 + (1 - z) * 70 + tab / ialt * 190 + oeverst * 60 + (hj === 'v' ? 4 : 0) + (zo.lys < 90 ? 8 : 0);
+          const point = zo.uro + zv.uro * 0.5 + (1 - z) * (trin.length > 5 ? 35 : 70) + tab / ialt * 190 + oeverst * 60 + (hj === 'v' ? 4 : 0) + (zo.lys < 90 ? 8 : 0);
           if (!bedst || point < bedst.point) bedst = { point, z, del, top: top * k, hj, zo };
         }
       }
