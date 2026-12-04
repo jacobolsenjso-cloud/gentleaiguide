@@ -15,7 +15,7 @@ const items = (await getCollection('guides', isPublished))
 ---
 <Base title={`${cat.name} — The Gentle AI Guide`} description={`${cat.blurb}. Articles in the ${cat.name} section of The Gentle AI Guide.`}>
   <div class="wrap page-top page-top--spot">
-    <img class="spot" src={`/images/spots/${cat.slug}.png`} alt="" width="480" height="480" loading="eager" />
+    <img class="spot" src={`/images/spots/${cat.slug}.webp`} alt="" width="480" height="480" loading="eager" />
     <div>
       <p class="kicker">Section</p>
       <h1>{cat.name}</h1>

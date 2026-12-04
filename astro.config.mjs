@@ -19,8 +19,12 @@ const webpBilleder = {
         for (const f of readdirSync(mappe).filter((x) => x.endsWith('.png'))) {
           const buf = readFileSync(mappe + f);
           if (await harGammeltMaerke(buf)) gamle++;
-          else writeFileSync(mappe + f, await (navn === 'spots' || f.endsWith('-spot.png') ? signerSpot : signerScene)(buf));
-          if (navn === 'articles') writeFileSync(mappe + f.replace(/\.png$/, '.webp'), await sharp(mappe + f).keepXmp().webp({ quality: 86 }).toBuffer());
+          // visH = hvor høj figuren står på siden: artikel-toppen ca. 343 px, sidefigurerne ca. 240 px (CSS i Base.astro)
+          else if (navn === 'spots') writeFileSync(mappe + f, await signerSpot(buf, 240));
+          else if (f.endsWith('-spot.png')) writeFileSync(mappe + f, await signerSpot(buf, 343));
+          else writeFileSync(mappe + f, await signerScene(buf));
+          // Alle billeder vises som WebP (Jacob 4/12-2026); PNG'en bliver kun liggende som kilde
+          writeFileSync(mappe + f.replace(/\.png$/, '.webp'), await sharp(mappe + f).keepXmp().webp({ quality: 86 }).toBuffer());
           antal++;
         }
       }

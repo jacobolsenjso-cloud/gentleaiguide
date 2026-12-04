@@ -107,9 +107,14 @@ export async function signerScene(buf) {
 }
 
 // Fri figur (gennemsigtig): samme to mærker i smalle, gennemsigtige strimler over og under figuren.
-export async function signerSpot(buf) {
+// Figuren vises formindsket (visH = hvor høj hele billedet står på siden, desktop). Mærket skaleres,
+// så navnet står i SKAERM_PX på skærmen - samme som på scenebillederne (19 px x 656/1024 = ca. 12 px).
+// Uden dette blev mærket ca. 40 % mindre end på scenerne (Jacob 4/12-2026).
+const SKAERM_PX = 11.5;
+export async function signerSpot(buf, visH = 369) {
   const { width: w, height: h } = await sharp(buf).metadata();
-  const sk = Math.max(0.8, Math.min(1.15, w / 800)), luft = Math.round(10 * sk);
+  const r = SKAERM_PX / MAAL.maerke.fs, baand = maal('ai', 1).h + maal('maerke', 1).h + 40;
+  const sk = Math.max(0.8, Math.min(3, (r * h) / (visH - r * baand))), luft = Math.round(10 * sk);
   const m = maal('maerke', sk), a = maal('ai', sk), oppe = a.h + luft * 2, nede = m.h + luft * 2;
   const svg = `<svg width="${w}" height="${oppe + h + nede}" xmlns="http://www.w3.org/2000/svg">${SKYGGE}${pille('ai', luft, luft, sk)}${pille('maerke', w - luft - m.w, oppe + h + luft, sk)}</svg>`;
   const stor = await sharp(buf).ensureAlpha().extend({ top: oppe, bottom: nede, background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();

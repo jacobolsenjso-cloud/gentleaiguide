@@ -39,7 +39,7 @@ const articleSchema = {
   mainEntityOfPage: pageUrl,
   headline: guide.data.title,
   description: guide.data.summary ?? guide.data.description,
-  image: guide.data.image ? [`https://gentleaiguide.com${guide.data.image}`] : undefined,
+  image: guide.data.image ? [`https://gentleaiguide.com${webp(guide.data.image)}`] : undefined,
   datePublished: published.toISOString(),
   dateModified: guide.data.updated.toISOString(),
   author: { '@id': 'https://gentleaiguide.com/#organization' },

@@ -26,7 +26,7 @@ const ORG = {
   '@id': 'https://gentleaiguide.com/#organization',
   name: 'The Gentle AI Guide',
   url: 'https://gentleaiguide.com/',
-  logo: { '@type': 'ImageObject', url: 'https://gentleaiguide.com/logo-512.png', width: 512, height: 512 },
+  logo: { '@type': 'ImageObject', url: 'https://gentleaiguide.com/logo-512.webp', width: 512, height: 512 },
   email: 'hello@gentleaiguide.com',
 };
 const WEBSITE = {
@@ -41,7 +41,7 @@ const WEBSITE = {
 const graph = [ORG, WEBSITE, ...(Array.isArray(schema) ? schema : schema ? [schema] : [])];
 const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL(image ?? '/images/articles/01-what-is-ai.png', Astro.site);
+const ogImage = new URL((image ?? '/images/articles/01-what-is-ai.png').replace(/\.png$/, '.webp'), Astro.site);
 const current = Astro.url.pathname;
 ---
 <!doctype html>
