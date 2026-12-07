@@ -8,7 +8,7 @@ order: 37
 published: 2026-12-07
 updated: 2026-12-07
 image: "/images/articles/37-describe-an-image.png"
-imageAlt: "PLACEHOLDER"
+imageAlt: "Two smartphones on a wooden table, with two old garden photographs resting on one of them"
 label: "Everyday use"
 figure: "scene"
 targetQuestion: "how to use ai to describe an image"
