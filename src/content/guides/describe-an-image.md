@@ -8,7 +8,7 @@ order: 37
 published: 2026-12-07
 updated: 2026-12-07
 image: "/images/articles/37-describe-an-image.png"
-imageAlt: "Two smartphones on a wooden table, with two old garden photographs resting on one of them"
+imageAlt: "A smartphone lying on a wooden table showing a picture of a single flower, with a cup of tea beside it"
 label: "Everyday use"
 figure: "scene"
 targetQuestion: "how to use ai to describe an image"
