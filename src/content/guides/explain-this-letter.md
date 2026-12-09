@@ -20,7 +20,7 @@ This is a job AI is genuinely good at. Not "sort of useful" — good. Turning of
 
 ## The basic move
 
-1. Type the letter in, or paste it if you have it as an email or PDF. (Many chatbots also let you photograph a paper letter with your phone.)
+1. Type the letter in, or paste it if you have it as an email or PDF. (Many chatbots also let you photograph a paper letter with your phone — see [how to use AI to describe an image](/guides/describe-an-image/).)
 2. Above it, type: **"Explain this letter to me in plain English. What is it asking me to do, and by when?"**
 3. Read the answer.
 
