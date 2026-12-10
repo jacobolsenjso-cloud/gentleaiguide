@@ -8,7 +8,7 @@ order: 38
 published: 2026-12-10
 updated: 2026-12-10
 image: "/images/articles/38-what-will-ai-replace.png"
-imageAlt: ""
+imageAlt: "A wooden toolbox with a hammer on a desk, a tablet with a blank screen leaning against it"
 label: "Questions"
 figure: "scene"
 targetQuestion: "what will ai replace"
@@ -44,7 +44,7 @@ For many readers of this site, the more practical question isn't about jobs at a
 
 Here's where you're likely to notice it:
 
-- **Customer service.** The UK report lists call-centre and contact-centre work among the jobs most exposed. In practice, that may mean meeting more chatbots and automated phone lines when you contact a bank, an energy company or a council. It's worth knowing [who is responsible when a company's AI gets it wrong](/guides/responsible-for-ai-mistakes/) — usually the company, not you.
+- **Customer service.** The UK report, drawing on the ILO's research, points to call-centre and contact-centre work as especially exposed. In practice, that may mean meeting more chatbots and automated phone lines when you contact a bank, an energy company or a council. It's worth knowing [who is responsible when a company's AI gets it wrong](/guides/responsible-for-ai-mistakes/) — usually the company, not you.
 - **Paperwork and forms.** Some routine letters, summaries and form-filling may increasingly be drafted by AI, both by companies writing to you and by you writing back.
 - **Searching for things.** Some searches now show a written AI summary above the usual list of links. [Here's how Google's version works](/guides/google-ai-works/), and why you should still check anything that matters.
 
