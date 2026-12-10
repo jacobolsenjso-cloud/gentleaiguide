@@ -58,7 +58,7 @@ Here is the part that matters more for daily life. An AI doesn't need to be self
 2. **Scammers use it.** Fake voices, fake emails and fake videos are here now. [AI scams aimed at people over 50](/guides/ai-scams/) lists the ones to recognise.
 3. **It's easy to over-trust.** Because it talks so naturally, we tend to treat it like a person. A good habit is to remember it is a tool, however friendly it sounds.
 
-None of these needs a machine with feelings. They need you to stay a little careful, which you can do.
+None of these needs a machine with feelings. They need you to stay a little careful, which you can do. And if your worry is more about jobs than feelings, [what AI will replace](/guides/what-will-ai-replace/) looks at what the official research says.
 
 ## If it still worries you
 
