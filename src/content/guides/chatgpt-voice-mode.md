@@ -8,7 +8,7 @@ order: 39
 published: 2026-12-14
 updated: 2026-12-14
 image: "/images/articles/39-chatgpt-voice-mode.png"
-imageAlt: "PLACEHOLDER"
+imageAlt: "A smartphone showing a glowing blue circle on its screen, with two pairs of reading glasses beside it"
 label: "Tools"
 figure: "scene"
 targetQuestion: "how to chatgpt voice mode"
