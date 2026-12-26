@@ -54,7 +54,7 @@ You don't need most of them. The three worth knowing:
 - **The list on the left**: your previous conversations. Click one to continue it.
 - **The paperclip or "+" near the typing box**: attach a photo or file to ask about. Handy for "what does this letter say?" — [with the personal details blanked out](/guides/explain-this-letter/).
 
-Everything else — voice, image creation, "projects," the settings — you can explore when you're curious. None of it is required.
+Everything else — [voice](/guides/chatgpt-voice-mode/), image creation, "projects," the settings — you can explore when you're curious. None of it is required.
 
 ## Three things it's especially good for
 
