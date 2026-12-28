@@ -8,7 +8,7 @@ order: 40
 published: 2026-12-28
 updated: 2026-12-28
 image: "/images/articles/40-why-so-much-water.png"
-imageAlt: ""
+imageAlt: "A glass half full of blue water standing on a small round wooden table"
 label: "Basics"
 figure: "scene"
 targetQuestion: "why does ai use so much water"
