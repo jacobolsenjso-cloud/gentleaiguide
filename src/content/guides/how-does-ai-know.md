@@ -24,7 +24,7 @@ Before you ever typed a word to it, the model (the engine behind the chatbot) wa
 
 **Guess the next word.**
 
-Show it "The capital of France is…" and it guesses "Paris." Get it wrong, adjust, try again. Repeat for months on thousands of powerful computers. By the end, it has become extraordinarily good at predicting what words are likely to follow other words — about almost any subject humans have written about.
+Show it "The capital of France is…" and it guesses "Paris." Get it wrong, adjust, try again. Repeat for months on thousands of powerful computers. (Those computers run hot, which is [why AI uses so much water](/guides/why-so-much-water/).) By the end, it has become extraordinarily good at predicting what words are likely to follow other words — about almost any subject humans have written about.
 
 That's the heart of it. Companies then train it further, so it follows instructions and answers politely. But almost everything it does grows out of that one skill.
 
